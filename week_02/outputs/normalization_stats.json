@@ -1,0 +1,31 @@
+{
+  "fit_split": "train_only (zero val/test leakage)",
+  "seed": 42,
+  "train_only_raw_512": {
+    "n_images": 339,
+    "n_content_pixels": 79501824,
+    "mean": 0.618359,
+    "std": 0.246169,
+    "p01": 0.003922,
+    "p50": 0.658824,
+    "p99": 0.980392
+  },
+  "train_only_percentile_224": {
+    "n_images": 339,
+    "n_content_pixels": 15226848,
+    "mean": 0.599505,
+    "std": 0.270293,
+    "p01": 0.0,
+    "p50": 0.644,
+    "p99": 1.0
+  },
+  "train_only_percentile_512": {
+    "n_images": 339,
+    "n_content_pixels": 79501824,
+    "mean": 0.59866,
+    "std": 0.270283,
+    "p01": 0.0,
+    "p50": 0.643243,
+    "p99": 1.0
+  }
+}

@@ -1,0 +1,7 @@
+artifact,raw_total_count,clean_total_count,reduction_pct
+xxxx_tokens,441,0,100.0
+angle_brackets,1,0,100.0
+missing_space_after_period,4,0,100.0
+duplicate_or_spaced_periods,66,0,100.0
+space_before_punct,46,0,100.0
+multiple_spaces,5,0,100.0

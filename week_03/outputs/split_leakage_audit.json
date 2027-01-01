@@ -1,0 +1,29 @@
+{
+  "total_paired_studies": 483,
+  "unique_patients": 483,
+  "unique_studies": 483,
+  "unique_images": 483,
+  "patient_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "study_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "image_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "excluded_study_16_absent": true,
+  "cross_split_exact_text_matches": 17,
+  "cross_split_near_dup_4gram_ge_085": 3,
+  "cross_split_abnormal_text_matches": 1,
+  "within_split_exact_template_groups": 9,
+  "all_images_verified_on_disk": 483,
+  "negation_cue_retention_pct": 100.0,
+  "uncertainty_cue_retention_pct": 100.0
+}

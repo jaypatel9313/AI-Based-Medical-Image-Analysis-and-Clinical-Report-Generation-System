@@ -1,0 +1,33 @@
+cue_type,cue,raw_count,clean_count,retention_pct
+NEGATION,no,965,965,100.0
+NEGATION,without,63,63,100.0
+NEGATION,negative for,22,22,100.0
+NEGATION,free of,17,17,100.0
+NEGATION,not,16,16,100.0
+NEGATION,absence of,1,1,100.0
+UNCERTAINTY,appear,38,38,100.0
+UNCERTAINTY,may,29,29,100.0
+UNCERTAINTY,suggest,18,18,100.0
+UNCERTAINTY,consistent with,17,17,100.0
+UNCERTAINTY,recommend,11,11,100.0
+UNCERTAINTY,could,10,10,100.0
+UNCERTAINTY,borderline,9,9,100.0
+UNCERTAINTY,appears,9,9,100.0
+UNCERTAINTY,appearing,9,9,100.0
+UNCERTAINTY,compatible with,9,9,100.0
+UNCERTAINTY,possibly,9,9,100.0
+UNCERTAINTY,age-indeterminate,6,6,100.0
+UNCERTAINTY,recommended,5,5,100.0
+UNCERTAINTY,probable,4,4,100.0
+UNCERTAINTY,apparent,3,3,100.0
+UNCERTAINTY,possible,3,3,100.0
+UNCERTAINTY,probably,2,2,100.0
+UNCERTAINTY,suspicious for,2,2,100.0
+UNCERTAINTY,difficult to exclude,1,1,100.0
+UNCERTAINTY,differential considerations,1,1,100.0
+UNCERTAINTY,suggestion,1,1,100.0
+UNCERTAINTY,nonspecific,1,1,100.0
+UNCERTAINTY,potential,1,1,100.0
+UNCERTAINTY,presumably,1,1,100.0
+UNCERTAINTY,cannot exclude,1,1,100.0
+UNCERTAINTY,questionable,1,1,100.0

@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "check": "config_and_orientation_policy",
+      "passed": true,
+      "detail": "seed=42, resolutions=(224, 512), hflip=False, vflip=False"
+    },
+    {
+      "check": "split_zero_patient_leakage",
+      "passed": true,
+      "detail": "counts={'train': 339, 'val': 72, 'test': 72}, total=483, overlaps=(tr&va=0, tr&te=0, va&te=0)"
+    },
+    {
+      "check": "excluded_flagged_study_absent",
+      "passed": true,
+      "detail": "study_id=16 (REPORT_MISSING_CLINICAL_TEXT) excluded from all splits"
+    },
+    {
+      "check": "loader_determinism_res_224",
+      "passed": true,
+      "detail": "shape=(3, 224, 224), dtype=float32, finite=True, max_abs_diff=0.0"
+    },
+    {
+      "check": "loader_determinism_res_512",
+      "passed": true,
+      "detail": "shape=(3, 512, 512), dtype=float32, finite=True, max_abs_diff=0.0"
+    },
+    {
+      "check": "all_images_resolve_on_disk",
+      "passed": true,
+      "detail": "resolved=483/483, missing=0"
+    },
+    {
+      "check": "seeded_augmentation_reproducibility",
+      "passed": true,
+      "detail": "same_epoch_identical=True, diff_epoch_varied=True, epoch_diff_mae=0.34636"
+    },
+    {
+      "check": "orientation_safety_guard_blocks_flip",
+      "passed": true,
+      "detail": "ValueError raised when allow_horizontal_flip=True"
+    },
+    {
+      "check": "batch_iterator_check",
+      "passed": true,
+      "detail": "batch_shape=(8, 3, 512, 512), dtype=float32"
+    },
+    {
+      "check": "train_only_normalization_stats_synced",
+      "passed": true,
+      "detail": "cfg=(mean=0.59866, std=0.27028), stats_source=train_only (zero val/test leakage)"
+    },
+    {
+      "check": "val_test_augmentation_strictly_disabled",
+      "passed": true,
+      "detail": "val loader ignored enable_augmentation=True (deterministic eval preserved)"
+    }
+  ],
+  "all_passed": true
+}

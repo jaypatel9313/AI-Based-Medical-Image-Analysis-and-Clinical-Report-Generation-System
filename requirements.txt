@@ -1,0 +1,9 @@
+numpy>=1.24
+pandas>=2.0
+pillow>=10.0
+scipy>=1.10
+matplotlib>=3.7
+jupyter>=1.0
+ipykernel>=6.0
+# Optional acceleration (Week 02 notebook includes pure-NumPy Zuiderveld CLAHE):
+# opencv-python>=4.8

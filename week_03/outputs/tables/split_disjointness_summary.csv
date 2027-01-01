@@ -1,0 +1,4 @@
+split,n_studies,unique_patients,unique_images,n_normal,n_abnormal,abnormal_pct,both_sections,impression_only,findings_only,has_negation_pct,has_uncertainty_pct
+train,339,339,339,130,209,61.65,301,37,1,94.1,28.61
+val,72,72,72,28,44,61.11,68,4,0,95.83,23.61
+test,72,72,72,28,44,61.11,60,12,0,93.06,18.06

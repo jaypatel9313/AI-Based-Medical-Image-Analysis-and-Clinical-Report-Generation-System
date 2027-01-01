@@ -1,0 +1,47 @@
+{
+  "dataset_root": "C:\\Users\\Acer\\.gemini\\antigravity\\scratch\\cxr_manifest_audit\\sample_500_iu_xray",
+  "total_images_on_disk": 937,
+  "total_projection_rows": 937,
+  "total_report_rows": 500,
+  "valid_paired_records": 935,
+  "unmatched_records_total": 2,
+  "images_on_disk_without_projection": 0,
+  "projection_rows_missing_image": 0,
+  "corrupt_or_unreadable_images": 0,
+  "projection_rows_without_report": 0,
+  "reports_without_images": 0,
+  "paired_missing_clinical_text": 2,
+  "paired_missing_finding_labels": 0,
+  "duplicate_projection_filenames": 0,
+  "duplicate_report_uids": 0,
+  "selected_modality": "CXR - Frontal",
+  "min_paired_samples_threshold": 300,
+  "modality_breakdown": [
+    {
+      "modality": "CXR - Frontal",
+      "total_projection_rows": 484,
+      "valid_paired_records": 483,
+      "unique_studies": 483,
+      "unique_patients": 483,
+      "records_with_clinical_text": 483,
+      "records_with_finding_labels": 484,
+      "abnormal_records": 297,
+      "normal_records": 186,
+      "meets_threshold": true,
+      "selection_status": "SELECTED_SUPPORTED_MODALITY"
+    },
+    {
+      "modality": "CXR - Lateral",
+      "total_projection_rows": 453,
+      "valid_paired_records": 452,
+      "unique_studies": 452,
+      "unique_patients": 452,
+      "records_with_clinical_text": 452,
+      "records_with_finding_labels": 453,
+      "abnormal_records": 277,
+      "normal_records": 175,
+      "meets_threshold": true,
+      "selection_status": "ELIGIBLE"
+    }
+  ]
+}

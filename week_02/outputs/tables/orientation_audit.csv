@@ -1,0 +1,484 @@
+study_id,patient_id,filename,split,is_normal,finding_labels,orig_mode,native_h,native_w,aspect_ratio_w_over_h,exif_orientation,exif_transposed,raw_mean,raw_std,raw_min,raw_max,pct_saturated_zero,pct_saturated_one,lr_intensity_diff_imgR_minus_imgL,sha256_prefix,report_has_left,report_has_right,report_has_bilateral,report_has_apex,report_has_costophrenic,report_has_cardiophrenic,report_has_cardiac_or_heart
+1,PAT_IM-0001,1_IM-0001-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.57453,0.27233,0.00784,1.0,0.0,0.167,-0.10492,bb103db9c78d,0,0,0,0,0,0,1
+2,PAT_IM-0002,2_IM-0002-4001.jpg,train,False,cardiomegaly|pulmonary artery,L,2048,2048,1.0,None,False,0.58939,0.30659,0.0,1.0,9.262,0.119,-0.02371,c63b0708f0ca,0,0,0,0,0,0,1
+3,PAT_IM-0003,3_IM-0003-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.5496,0.29422,0.0,1.0,0.002,0.153,-0.03009,7493602a3f1f,0,0,0,0,0,0,0
+4,PAT_IM-0004,4_IM-0004-4001.jpg,train,False,"bullous emphysema|cicatrix|opacity|pulmonary disease, chronic obstructive|pulmonary fibrosis",L,2496,2048,0.8205,None,False,0.6245,0.23473,0.04706,1.0,0.0,0.231,-0.02967,195a85074ca4,1,1,1,1,0,0,1
+5,PAT_IM-0005,5_IM-0005-4001.jpg,test,False,lung|osteophyte|thickening,L,2486,2048,0.8238,None,False,0.59032,0.30834,0.0,1.0,0.137,0.417,0.0347,6a391df94a03,0,0,0,1,0,0,1
+6,PAT_IM-0006,6_IM-0006-4001.jpg,train,True,normal,L,2496,2048,0.8205,None,False,0.65549,0.24692,0.0,1.0,0.008,0.097,-0.00762,018320b64bc0,0,0,0,0,0,0,1
+7,PAT_IM-0007,7_IM-0007-4001.jpg,val,False,arthritis|pulmonary atelectasis|spondylosis,L,2048,2048,1.0,None,False,0.58916,0.28514,0.0,1.0,0.009,0.067,0.01804,6af2d4057967,0,0,0,0,0,0,1
+8,PAT_IM-0008,8_IM-0008-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.53502,0.2827,0.0,1.0,6.63,0.219,-0.06624,2903a1a222a3,0,0,0,0,0,0,1
+9,PAT_IM-0009,9_IM-0009-4001.jpg,train,False,calcified granuloma|density,L,2048,2048,1.0,None,False,0.60864,0.23865,0.1098,1.0,0.0,0.028,0.02101,607bc8037276,1,1,0,0,0,1,1
+10,PAT_IM-0010,10_IM-0010-4001.jpg,test,False,calcified granuloma,L,2048,2496,1.2188,None,False,0.64947,0.1975,0.07843,1.0,0.0,0.185,0.09113,25b28acd0560,0,1,0,0,0,0,1
+11,PAT_IM-0011,11_IM-0011-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.44614,0.2874,0.0,1.0,10.415,0.344,0.06791,a333a3d0a04e,0,0,0,0,0,0,1
+12,PAT_IM-0012,12_IM-0012-4001.jpg,test,True,normal,L,2048,2496,1.2188,None,False,0.63706,0.24837,0.0,1.0,0.0,0.232,-0.00508,9839b6a804d8,0,0,0,0,0,0,1
+13,PAT_IM-0013,13_IM-0013-4001.jpg,train,False,cardiac shadow,L,2048,2496,1.2188,None,False,0.67382,0.1802,0.06275,1.0,0.0,0.217,-0.04368,d3170980dd05,0,0,0,0,0,0,1
+14,PAT_IM-0014,14_IM-0014-4001.jpg,train,False,lung|markings,L,2048,2048,1.0,None,False,0.57277,0.26017,0.14118,1.0,0.0,0.13,0.06148,df1bc55e4579,0,0,0,0,0,0,1
+15,PAT_IM-0015,15_IM-0015-4001.jpg,train,False,granulomatous disease,L,2496,2048,0.8205,None,False,0.59009,0.23803,0.01569,1.0,0.0,0.286,0.03453,dcf39a77af54,0,0,0,0,0,0,1
+17,PAT_IM-0017,17_IM-0017-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.71043,0.17696,0.0,1.0,0.0,0.092,-0.03667,8420ea32a669,0,0,0,0,0,0,1
+18,PAT_IM-0018,18_IM-0018-4001.jpg,train,False,pleural effusion,L,2048,2048,1.0,None,False,0.68792,0.197,0.16863,1.0,0.0,0.037,-0.05008,316f359ad0f6,0,0,0,0,0,0,1
+19,PAT_IM-0019,19_IM-0019-4001.jpg,train,False,"aorta, thoracic|thoracic vertebrae",L,2048,2496,1.2188,None,False,0.611,0.22647,0.03922,1.0,0.0,0.125,0.00814,385b77e836ac,0,0,0,0,0,0,1
+20,PAT_IM-0020,20_IM-0020-4001.jpg,train,True,normal,L,2671,2048,0.7668,None,False,0.59665,0.26247,0.0,1.0,3.881,0.244,0.06185,5f898b42461e,0,0,0,0,0,0,1
+21,PAT_IM-0021,21_IM-0021-4001.jpg,val,False,breast implants|calcified granuloma|deformity,L,2048,2500,1.2207,None,False,0.60597,0.21743,0.0,1.0,0.001,0.323,0.04657,6458a4d091af,0,0,0,0,0,0,1
+22,PAT_IM-0022,22_IM-0022-4001.jpg,train,True,normal,L,2496,2048,0.8205,None,False,0.66469,0.18734,0.08627,1.0,0.0,0.232,-0.00594,aec30123b2b7,0,0,0,0,0,0,1
+23,PAT_IM-0023,23_IM-0023-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.52017,0.275,0.0,1.0,0.126,0.375,0.02706,0a8da03f7d63,0,0,0,0,0,0,1
+24,PAT_IM-0024,24_IM-0024-4001.jpg,test,True,normal,L,2048,2496,1.2188,None,False,0.65249,0.19017,0.04314,1.0,0.0,0.181,-0.02368,2e80536a7644,0,0,0,0,0,0,1
+25,PAT_IM-0025,25_IM-0025-4001.jpg,train,False,"airspace disease|lung|lung, hyperlucent|pleural effusion|pulmonary emphysema|sutures",L,2048,2048,1.0,None,False,0.42102,0.313,0.0,1.0,19.822,0.246,0.01694,f16c2bc98634,1,1,1,1,0,0,1
+26,PAT_IM-0026,26_IM-0026-4001.jpg,train,False,spondylosis,L,2048,2048,1.0,None,False,0.59961,0.24651,0.01176,1.0,0.0,0.233,0.0766,07ae34962a6e,0,0,0,0,0,0,1
+27,PAT_IM-0027,27_IM-0027-4001.jpg,train,False,diaphragm|lung|thoracic vertebrae,L,2496,2048,0.8205,None,False,0.67571,0.24171,0.01961,1.0,0.0,0.11,-0.01,308a26bc3f1e,0,0,0,0,0,0,1
+28,PAT_IM-0028,28_IM-0028-4001.jpg,val,False,cardiac shadow|consolidation|opacity|pulmonary atelectasis|pulmonary congestion,L,2048,2139,1.0444,None,False,0.58725,0.2469,0.0,1.0,0.005,0.227,0.10627,623d61e8ddde,1,0,1,0,0,0,1
+29,PAT_IM-0029,29_IM-0029-4001.jpg,train,False,"airspace disease|cardiomegaly|diaphragm|tube, inserted",L,2048,2048,1.0,None,False,0.62398,0.23908,0.0,1.0,0.0,0.356,0.02338,61aeb6f1ec1c,1,1,0,0,0,0,1
+30,PAT_IM-0030,30_IM-0030-4001.jpg,val,True,normal,L,2048,2496,1.2188,None,False,0.66654,0.21285,0.02745,1.0,0.0,0.197,-0.0113,9b40c90c1b09,0,0,0,0,0,0,1
+31,PAT_IM-0031,31_IM-0031-4001.jpg,train,False,markings,L,2048,2496,1.2188,None,False,0.62376,0.25961,0.0,1.0,0.0,0.085,0.01419,70b7ac30fd35,0,0,0,0,0,0,0
+32,PAT_IM-0032,32_IM-0032-4001.jpg,train,False,costophrenic angle,L,2048,2051,1.0015,None,False,0.71493,0.18005,0.21569,1.0,0.0,0.436,0.02848,76049c04ebf9,0,1,0,0,1,0,1
+33,PAT_IM-0033,33_IM-0033-4001.jpg,train,False,surgical instruments,L,2048,2494,1.2178,None,False,0.67156,0.2284,0.0,1.0,0.0,0.244,-0.03703,153251667f0d,1,0,0,0,0,0,1
+34,PAT_IM-0034,34_IM-0034-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.53059,0.31363,0.0,1.0,0.014,0.136,-0.01604,c5e655a8e328,0,0,0,0,0,0,1
+35,PAT_IM-0035,35_IM-0035-4001.jpg,val,False,diaphragm|emphysema|lung|thoracic vertebrae,L,2048,2442,1.1924,None,False,0.52827,0.23587,0.0,1.0,0.02,0.351,-0.01605,9b9021da8536,0,0,0,0,0,0,1
+36,PAT_IM-0036,36_IM-0036-4001.jpg,test,True,normal,L,2496,2048,0.8205,None,False,0.57662,0.21638,0.0,1.0,0.0,0.367,0.03276,48c6b2b903f0,0,0,0,0,0,0,0
+37,PAT_IM-0037,37_IM-0037-4001.jpg,train,False,opacity,L,2048,2474,1.208,None,False,0.64965,0.23051,0.0,1.0,0.033,0.105,0.01554,5e9ebf9c9a3a,0,1,0,0,0,0,1
+38,PAT_IM-0038,38_IM-0038-4001.jpg,test,True,normal,L,2496,2048,0.8205,None,False,0.66171,0.20022,0.02745,1.0,0.0,0.363,0.00356,54f1d65f6ceb,0,0,0,0,0,0,1
+39,PAT_IM-0039,39_IM-0039-4001.jpg,val,False,no indexing,L,2048,2260,1.1035,None,False,0.54339,0.24785,0.0,1.0,0.113,0.346,0.06878,e093d0820c5f,0,0,0,0,0,0,1
+40,PAT_IM-0040,40_IM-0040-4001.jpg,train,False,deformity|emphysema|lung|osteophyte,L,2052,2048,0.9981,None,False,0.55155,0.25608,0.0,1.0,0.003,0.149,-0.00394,9dab6d4c3503,0,0,1,0,0,0,1
+41,PAT_IM-0041,41_IM-0041-4001.jpg,train,False,"lung diseases, interstitial|opacity|volume loss",L,2048,2051,1.0015,None,False,0.67172,0.20055,0.21569,1.0,0.0,0.066,0.03268,629fd33b8c16,1,0,1,0,0,0,1
+42,PAT_IM-0042,42_IM-0042-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.6233,0.21876,0.12157,1.0,0.0,0.084,0.09646,82aa07b044f5,0,0,0,0,0,0,1
+43,PAT_IM-0043,43_IM-0043-4001.jpg,train,False,no indexing,L,2048,2496,1.2188,None,False,0.62772,0.19234,0.01176,1.0,0.0,0.195,0.03818,c3cd37afc969,0,0,0,0,0,0,1
+44,PAT_IM-0044,44_IM-0044-4001.jpg,train,True,normal,L,2070,2048,0.9894,None,False,0.35571,0.24414,0.0,1.0,15.387,0.39,-0.09853,8fd3bc7aeb03,0,0,0,0,0,0,1
+45,PAT_IM-0045,45_IM-0045-4001.jpg,val,False,cardiomegaly|pulmonary congestion,L,2048,2496,1.2188,None,False,0.64318,0.16655,0.07843,1.0,0.0,0.203,0.01581,44e0117e0cc6,0,0,0,0,0,0,1
+46,PAT_IM-0046,46_IM-0046-4001.jpg,train,True,normal,L,2048,2494,1.2178,None,False,0.71109,0.23102,0.0,1.0,0.0,0.345,-0.01679,8910aeb447de,0,0,0,0,0,0,0
+47,PAT_IM-0047,47_IM-0047-4001.jpg,train,False,stents|thickening,L,2048,2048,1.0,None,False,0.65728,0.24562,0.1098,1.0,0.0,0.017,-0.06832,7656247bc854,0,0,0,1,0,0,1
+48,PAT_IM-0048,48_IM-0048-4001.jpg,test,False,bone and bones|nodule,L,2496,2048,0.8205,None,False,0.66086,0.1936,0.12157,1.0,0.0,0.155,0.00098,83daad85f386,1,0,0,0,0,0,1
+49,PAT_IM-0049,49_IM-0049-4001.jpg,train,False,aorta|calcified granuloma|thickening|thoracic vertebrae,L,2048,2496,1.2188,None,False,0.67661,0.21278,0.0,1.0,0.0,0.104,-0.06713,fdc4318ba41f,0,1,0,1,0,0,1
+50,PAT_IM-0050,50_IM-0050-4001.jpg,val,False,cardiomegaly|lung|spine,L,2048,2496,1.2188,None,False,0.61161,0.22372,0.0,1.0,0.006,0.136,0.07507,f79a8fb8b317,0,0,0,0,0,0,1
+51,PAT_IM-0051,51_IM-0051-4001.jpg,val,False,calcified granuloma,L,2048,2081,1.0161,None,False,0.53146,0.25484,0.0,1.0,0.23,0.175,0.0122,1c1a370bd7f8,0,0,0,0,0,0,1
+52,PAT_IM-0052,52_IM-0052-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.68794,0.17327,0.09804,1.0,0.0,0.19,0.00405,1b0a18777eef,0,0,0,0,0,0,1
+53,PAT_IM-0053,53_IM-0053-4001.jpg,val,False,lung|opacity|pulmonary atelectasis,L,2048,2048,1.0,None,False,0.60008,0.26678,0.12157,1.0,0.0,0.027,0.04071,71d8bc72916c,0,1,0,0,0,0,1
+54,PAT_IM-0054,54_IM-0054-4001.jpg,test,False,"aorta, thoracic|calcified granuloma|pulmonary atelectasis",L,2048,2891,1.4116,None,False,0.58538,0.24703,0.0,1.0,0.011,0.127,-0.01436,b48858c18526,0,1,0,0,0,0,0
+55,PAT_IM-0055,55_IM-0055-4001.jpg,val,False,lung,L,2048,2496,1.2188,None,False,0.6965,0.14274,0.34118,1.0,0.0,0.139,-0.00673,f488a68693d4,0,0,0,0,0,0,1
+56,PAT_IM-0056,56_IM-0056-4001.jpg,train,True,normal,L,2496,2048,0.8205,None,False,0.63135,0.23633,0.0,1.0,0.0,0.16,-0.01342,0ff09d6affb2,0,0,0,0,0,0,1
+57,PAT_IM-0057,57_IM-0057-4001.jpg,test,False,"opacity|spine|tube, inserted",L,2048,2496,1.2188,None,False,0.63911,0.18408,0.00784,1.0,0.0,0.247,-0.00111,cd2953b9a103,0,0,1,0,0,0,1
+58,PAT_IM-0058,58_IM-0058-4001.jpg,test,False,scoliosis|thoracic vertebrae,L,2048,2496,1.2188,None,False,0.66375,0.18195,0.23137,1.0,0.0,0.266,-0.04412,c092111e49ed,0,0,0,0,0,0,1
+59,PAT_IM-0059,59_IM-0059-4001.jpg,train,False,diaphragm,L,2048,2111,1.0308,None,False,0.78681,0.1895,0.07451,1.0,0.0,0.233,-0.04784,74fda3cb57fa,1,1,0,0,0,0,1
+60,PAT_IM-0060,60_IM-0060-4001.jpg,train,False,"density|hernia, hiatal|mass",L,2049,2048,0.9995,None,False,0.5361,0.26413,0.0,1.0,5.049,0.213,0.04882,ebe1195cc426,1,1,0,0,0,0,1
+61,PAT_IM-0061,61_IM-0061-4001.jpg,train,False,calcinosis,L,2048,2496,1.2188,None,False,0.73724,0.13975,0.30196,1.0,0.0,0.16,-0.04399,9557f162a2b2,0,1,0,0,0,0,1
+62,PAT_IM-0062,62_IM-0062-4001.jpg,train,False,calcinosis|spine|stents,L,2048,2494,1.2178,None,False,0.61935,0.235,0.0,1.0,0.0,0.221,-0.05279,1b92343ca1d1,0,0,0,0,0,0,1
+63,PAT_IM-0063,63_IM-0063-4001.jpg,val,False,aorta|calcinosis|diaphragm|markings|osteophyte,L,2048,2474,1.208,None,False,0.68304,0.17777,0.16471,1.0,0.0,0.064,0.00649,bb626832981b,0,0,0,0,0,0,1
+64,PAT_IM-0064,64_IM-0064-4001.jpg,test,False,pneumothorax|technical quality of image unsatisfactory,L,2048,2494,1.2178,None,False,0.60392,0.22242,0.0,1.0,0.0,0.206,0.05799,8fdd9afaaf5e,1,1,0,1,0,0,1
+65,PAT_IM-0065,65_IM-0065-4001.jpg,train,True,normal,L,2048,2494,1.2178,None,False,0.64287,0.23857,0.0,1.0,0.0,0.196,-0.08853,1efb770d7f61,0,1,0,0,0,0,1
+66,PAT_IM-0066,66_IM-0066-4001.jpg,test,True,normal,L,2048,2121,1.0356,None,False,0.5108,0.2674,0.0,1.0,7.341,0.102,0.0823,3c049fd83a71,0,0,0,0,0,0,1
+67,PAT_IM-0067,67_IM-0067-4001.jpg,train,False,lung|markings,L,2048,2048,1.0,None,False,0.58122,0.26203,0.0,1.0,0.008,0.24,0.12503,df89557d0afe,0,0,0,0,0,0,1
+68,PAT_IM-0068,68_IM-0068-4001.jpg,test,True,normal,L,2054,2048,0.9971,None,False,0.53028,0.26145,0.0,1.0,6.593,0.153,0.17395,f976bafc44fe,0,0,0,0,0,0,1
+69,PAT_IM-0069,69_IM-0069-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.52274,0.27207,0.00784,1.0,0.0,0.106,-0.0128,26adcebeea6b,0,0,0,0,0,0,1
+70,PAT_IM-0070,70_IM-0070-4001.jpg,train,False,granulomatous disease,L,2048,2496,1.2188,None,False,0.64274,0.19529,0.02353,1.0,0.0,0.116,-0.06109,e7fe458226d3,0,0,0,0,0,0,1
+71,PAT_IM-0071,71_IM-0071-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.63267,0.25903,0.0902,1.0,0.0,0.026,0.03905,9c1fe32c32ac,0,0,0,0,0,0,1
+72,PAT_IM-0072,72_IM-0072-4001.jpg,train,True,normal,L,2496,2048,0.8205,None,False,0.63531,0.2475,0.0,1.0,0.0,0.267,-0.0217,36f98924c4f2,0,0,0,0,0,0,1
+73,PAT_IM-0073,73_IM-0073-4001.jpg,train,False,emphysema|pleural effusion|pulmonary atelectasis,L,2048,2048,1.0,None,False,0.65401,0.22971,0.19216,1.0,0.0,0.171,0.04163,44d60d665451,1,1,1,0,0,0,0
+75,PAT_IM-0075,75_IM-0075-4001.jpg,val,False,"aorta, thoracic|atherosclerosis|calcified granuloma|cicatrix|opacity|pulmonary emphysema",L,2048,2496,1.2188,None,False,0.53055,0.20668,0.0,1.0,0.0,0.301,-0.00167,331bcef8ed27,1,0,1,0,0,0,1
+76,PAT_IM-0076,76_IM-0076-4001.jpg,train,False,cicatrix,L,2048,2048,1.0,None,False,0.59846,0.26367,0.0,1.0,0.09,0.196,0.00998,a64c86a33829,0,0,0,0,0,0,1
+77,PAT_IM-0077,77_IM-0077-4001.jpg,test,False,"bone diseases, metabolic|thickening",L,2048,2500,1.2207,None,False,0.57886,0.18995,0.0,1.0,0.002,0.353,-0.00178,965cd510fd95,0,0,0,1,0,0,0
+78,PAT_IM-0078,78_IM-0078-4001.jpg,train,False,pulmonary atelectasis,L,2048,2496,1.2188,None,False,0.70946,0.19218,0.08627,1.0,0.0,0.076,0.0225,003c0cb38632,1,1,0,0,0,0,1
+79,PAT_IM-0079,79_IM-0079-4001.jpg,train,True,normal,L,2048,2051,1.0015,None,False,0.66216,0.19726,0.12549,1.0,0.0,0.122,0.01636,1ee3f934035a,0,0,0,0,0,0,1
+80,PAT_IM-0080,80_IM-0080-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.61113,0.18429,0.03137,1.0,0.0,0.398,0.02506,967f5314a627,0,0,0,0,0,0,1
+82,PAT_IM-0082,82_IM-0082-4001.jpg,val,False,surgical instruments,L,2186,2048,0.9369,None,False,0.46265,0.26238,0.0,1.0,0.002,0.23,0.09789,8e2ef97b4095,1,0,0,0,0,0,1
+83,PAT_IM-0083,83_IM-0083-4001.jpg,val,True,normal,L,2101,2048,0.9748,None,False,0.52416,0.257,0.0,1.0,0.25,0.221,0.06095,8511e50afaae,0,0,0,0,0,0,1
+84,PAT_IM-0084,84_IM-0084-4001.jpg,val,False,lung|markings,L,2048,2496,1.2188,None,False,0.69166,0.20413,0.00784,1.0,0.0,0.074,-0.0151,3a5c2408abd4,0,0,0,0,0,0,1
+85,PAT_IM-0085,85_IM-0085-4001.jpg,train,False,calcified granuloma|spine,L,2048,2051,1.0015,None,False,0.64769,0.21131,0.12549,1.0,0.0,0.041,0.00046,af53732362b1,0,0,0,0,0,0,1
+86,PAT_IM-0086,86_IM-0086-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.68028,0.16858,0.33725,1.0,0.0,0.256,0.03165,c1f3667a65ec,0,0,0,0,0,0,1
+87,PAT_IM-0087,87_IM-0087-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.66689,0.19429,0.1098,1.0,0.0,0.103,-0.04899,a88aa7195617,0,0,0,0,0,0,1
+89,PAT_IM-0089,89_IM-0089-4001.jpg,train,True,normal,L,2496,2048,0.8205,None,False,0.721,0.18878,0.05882,1.0,0.0,0.219,-0.03334,4ca00bae4e7b,0,0,0,0,0,0,1
+90,PAT_IM-0090,90_IM-0090-4001.jpg,val,False,spine,L,2048,2051,1.0015,None,False,0.63821,0.19005,0.19216,1.0,0.0,0.107,-0.03895,c91da5d9fc89,0,0,0,0,0,0,1
+91,PAT_IM-0091,91_IM-0091-4001.jpg,test,False,pneumothorax|shift,L,2048,2264,1.1055,None,False,0.4435,0.3097,0.0,1.0,11.683,0.25,0.11206,48def48d861f,1,1,0,1,0,0,1
+92,PAT_IM-0092,92_IM-0092-4001.jpg,train,False,markings,L,2048,2494,1.2178,None,False,0.54431,0.30568,0.0,1.0,0.0,0.257,0.04711,9ab441c35d46,0,0,0,0,0,0,1
+93,PAT_IM-0093,93_IM-0093-4001.jpg,val,False,thoracic vertebrae,L,2048,2496,1.2188,None,False,0.69036,0.19436,0.02353,1.0,0.0,0.093,-0.0224,45bbab8cac9d,0,0,0,0,0,0,1
+94,PAT_IM-0094,94_IM-0094-4001.jpg,val,True,normal,L,2048,2496,1.2188,None,False,0.68828,0.19579,0.17647,1.0,0.0,0.102,-0.01659,fbaefba79720,0,0,0,0,0,0,1
+95,PAT_IM-0095,95_IM-0095-4001.jpg,train,False,calcified granuloma|osteophyte,L,2048,2056,1.0039,None,False,0.52672,0.28324,0.0,1.0,8.076,0.078,-0.02397,ad5f5c521fd7,0,1,0,0,0,0,1
+96,PAT_IM-0096,96_IM-0096-4001.jpg,train,True,normal,L,2496,2048,0.8205,None,False,0.6385,0.25107,0.0,1.0,0.0,0.103,-0.08933,edc291fdd98e,0,0,0,0,0,0,1
+97,PAT_IM-0097,97_IM-0097-4001.jpg,train,False,spondylosis,L,2494,2048,0.8212,None,False,0.62942,0.27112,0.0,1.0,0.0,0.263,0.04278,28bb759c9033,0,0,0,0,0,0,1
+98,PAT_IM-0098,98_IM-0098-4001.jpg,train,False,lung|pulmonary atelectasis,L,2048,2494,1.2178,None,False,0.69105,0.22745,0.0,1.0,0.0,0.223,0.03697,395a77c475af,0,0,0,0,0,0,1
+99,PAT_IM-0099,99_IM-0099-4001.jpg,train,False,foreign bodies,L,2085,2048,0.9823,None,False,0.58861,0.24604,0.0,1.0,0.001,0.293,0.06242,a1684dd83ce6,1,0,0,0,0,0,1
+100,PAT_IM-0100,100_IM-0100-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.62141,0.24348,0.0,1.0,0.002,0.144,-0.00114,b476651dfbba,0,0,0,0,0,0,1
+101,PAT_IM-0101,101_IM-0101-4001.jpg,train,False,cardiomegaly|diaphragm|dislocations|lung|opacity|pulmonary atelectasis|pulmonary congestion|shoulder|technical quality of image unsatisfactory,L,2048,2494,1.2178,None,False,0.6599,0.25431,0.0,1.0,0.0,0.183,0.00012,1870b6c1a087,1,0,1,0,0,0,1
+102,PAT_IM-0102,102_IM-0102-4001.jpg,train,False,density|lung,L,2052,2048,0.9981,None,False,0.55739,0.23662,0.06275,1.0,0.0,0.319,0.063,2a989536e42c,0,0,0,0,0,0,1
+103,PAT_IM-0103,103_IM-0103-4001.jpg,val,False,mediastinum|thoracic vertebrae,L,2496,2048,0.8205,None,False,0.71352,0.2198,0.01961,1.0,0.0,0.203,-0.04269,4754cf7d523a,0,1,0,0,0,0,1
+105,PAT_IM-0105,105_IM-0105-4001.jpg,test,False,"catheters, indwelling|costophrenic angle|pleural effusion",L,2496,2048,0.8205,None,False,0.66653,0.24629,0.0,1.0,0.002,0.23,0.01738,614b0f167ce4,1,0,1,0,1,0,1
+106,PAT_IM-0106,106_IM-0106-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.5906,0.27249,0.0,1.0,0.004,0.272,-0.03058,89e822b69a92,0,0,0,0,0,0,1
+107,PAT_IM-0107,107_IM-0107-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.65217,0.19891,0.00392,1.0,0.0,0.107,0.01413,12f2b4daf82c,0,0,0,0,0,0,0
+108,PAT_IM-0108,108_IM-0108-4001.jpg,train,False,lung|markings,L,2048,2309,1.1274,None,False,0.6124,0.2692,0.0,1.0,0.0,0.083,0.06679,b3253e210e72,1,0,0,0,0,0,1
+110,PAT_IM-0110,110_IM-0110-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.63103,0.23346,0.0,1.0,0.0,0.147,0.03283,237a59b6d2ef,0,0,0,0,0,0,1
+111,PAT_IM-0111,111_IM-0111-4001.jpg,train,False,"lung diseases, interstitial|pleural effusion",L,2048,2102,1.0264,None,False,0.61451,0.25753,0.0,1.0,0.023,0.109,-0.01597,da26b9dc58b9,0,1,0,0,0,0,0
+112,PAT_IM-0112,112_IM-0112-4001.jpg,train,False,"diaphragm|lung|pulmonary disease, chronic obstructive|spinal fusion|spine",L,2048,2052,1.002,None,False,0.52943,0.25575,0.0,1.0,5.903,0.18,0.00662,6f0aca9cbf30,0,0,0,0,0,0,1
+113,PAT_IM-0113,113_IM-0113-4001.jpg,train,False,density|nodule|opacity,L,2048,2496,1.2188,None,False,0.72787,0.13889,0.39608,1.0,0.0,0.268,-0.01259,8e111431a6f7,0,1,0,0,0,0,1
+114,PAT_IM-0114,114_IM-0114-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.73001,0.2268,0.05882,1.0,0.0,0.084,-0.03124,e5dd26a90eab,0,0,0,0,0,0,1
+115,PAT_IM-0115,115_IM-0115-4001.jpg,train,False,"lung|pulmonary disease, chronic obstructive",L,2048,2048,1.0,None,False,0.53485,0.30077,0.0,1.0,10.605,0.092,-0.02802,20372350d35f,0,0,0,0,0,0,1
+116,PAT_IM-0116,116_IM-0116-4001.jpg,train,False,calcified granuloma,L,2496,2048,0.8205,None,False,0.59033,0.21255,0.0,1.0,0.002,0.215,0.02949,00234f00495d,1,0,0,0,0,0,1
+117,PAT_IM-0117,117_IM-0117-4001.jpg,test,True,normal,L,2494,2048,0.8212,None,False,0.68207,0.24792,0.0,1.0,0.0,0.285,0.12793,1bdda8e3f012,0,0,0,0,0,0,0
+118,PAT_IM-0118,118_IM-0118-4001.jpg,train,False,airspace disease,L,2048,2048,1.0,None,False,0.61863,0.21909,0.12157,1.0,0.0,0.044,-0.03415,8ae73cad76a9,0,1,0,0,0,0,1
+119,PAT_IM-0119,119_IM-0119-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.59595,0.25457,0.08235,1.0,0.0,0.101,-0.01843,0539a00bcc8a,0,0,0,0,0,0,1
+120,PAT_IM-0120,120_IM-0120-4001.jpg,train,False,lung|markings|thoracic vertebrae,L,2048,2048,1.0,None,False,0.6983,0.24538,0.10196,1.0,0.0,0.048,0.09888,ec33b7498b69,0,0,0,0,0,0,1
+121,PAT_IM-0121,121_IM-0121-4001.jpg,train,True,normal,L,2048,2094,1.0225,None,False,0.57036,0.24796,0.0,1.0,0.005,0.266,0.03942,b07e60a0f37c,0,0,0,0,0,0,1
+122,PAT_IM-0122,122_IM-0122-4001.jpg,train,False,cicatrix,L,2048,2474,1.208,None,False,0.65233,0.19628,0.0,1.0,0.0,0.223,-0.00083,1e69260ec34d,0,0,0,0,0,0,0
+123,PAT_IM-0123,123_IM-0123-4001.jpg,train,False,aorta|cardiomegaly|density|opacity,L,2048,2494,1.2178,None,False,0.60777,0.26109,0.0,1.0,0.0,0.1,0.00871,735e363838c5,1,1,0,1,0,0,1
+124,PAT_IM-0124,124_IM-0124-4001.jpg,test,False,lung|markings|pleural effusion|pulmonary congestion,L,2048,2494,1.2178,None,False,0.71132,0.24637,0.0,1.0,0.0,0.205,0.11564,768a1775f736,1,1,0,0,0,0,1
+125,PAT_IM-0125,125_IM-0125-4001.jpg,train,False,no indexing,L,2048,2048,1.0,None,False,0.69636,0.19352,0.22745,1.0,0.0,0.205,0.01322,6c7c04aa5ae3,0,0,0,0,0,0,1
+126,PAT_IM-0126,126_IM-0126-4001.jpg,train,False,atherosclerosis|opacity|thoracic vertebrae,L,2494,2048,0.8212,None,False,0.63399,0.24561,0.0,1.0,0.0,0.335,0.08503,cba9f7fc3773,1,0,0,0,0,0,1
+127,PAT_IM-0127,127_IM-0127-4001.jpg,test,False,calcified granuloma,L,2048,2073,1.0122,None,False,0.57282,0.23089,0.0,1.0,0.055,0.285,0.08965,8bede00a828d,1,0,0,0,0,0,1
+128,PAT_IM-0128,128_IM-0128-4001.jpg,train,False,atherosclerosis|diaphragm|granulomatous disease|lung|markings|thoracic vertebrae,L,2021,2022,1.0005,None,False,0.82852,0.12725,0.39216,1.0,0.0,0.264,-0.05478,9b6c1e4906e9,0,0,0,0,0,0,1
+129,PAT_IM-0129,129_IM-0129-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.6029,0.19618,0.0,1.0,0.003,0.37,-0.0877,4a3e0b8730a7,0,0,0,0,0,0,1
+131,PAT_IM-0131,131_IM-0131-4001.jpg,train,False,calcified granuloma|surgical instruments,L,2048,2048,1.0,None,False,0.5252,0.31545,0.0,1.0,13.383,0.132,0.00816,73bea96b0b60,0,1,0,0,0,0,1
+132,PAT_IM-0132,132_IM-0132-4001.jpg,train,False,"aorta, thoracic",L,2048,2496,1.2188,None,False,0.68867,0.16825,0.13333,1.0,0.0,0.103,0.02168,0f6ed53cb770,0,0,0,0,0,0,1
+133,PAT_IM-0133,133_IM-0133-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.67995,0.20202,0.21569,1.0,0.0,0.294,-0.01657,3c7b61d4cc48,0,0,0,0,0,0,1
+134,PAT_IM-0134,134_IM-0134-4001.jpg,train,False,calcified granuloma,L,2048,2102,1.0264,None,False,0.55249,0.23897,0.0,1.0,0.237,0.178,0.04178,94f0392a9bde,0,1,0,0,0,0,1
+135,PAT_IM-0135,135_IM-0135-4001.jpg,test,True,normal,L,2496,2048,0.8205,None,False,0.6267,0.25022,0.0,1.0,0.0,0.231,-0.01035,61f3bafd08cf,0,0,0,0,0,0,1
+136,PAT_IM-0136,136_IM-0136-4001.jpg,train,True,normal,L,2063,2048,0.9927,None,False,0.52578,0.30982,0.0,1.0,10.732,0.319,0.0042,046f35ddeaee,0,0,0,0,0,0,1
+138,PAT_IM-0138,138_IM-0138-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.6199,0.22464,0.0,1.0,0.0,0.184,0.03352,6c1f9ef60bfa,0,0,0,0,0,0,1
+139,PAT_IM-0139,139_IM-0139-4001.jpg,train,False,"aorta, thoracic|calcinosis|cardiac shadow|cardiomegaly|diaphragm|lung|opacity|pulmonary disease, chronic obstructive|thoracic vertebrae",L,2048,2494,1.2178,None,False,0.64597,0.25218,0.0,1.0,0.001,0.22,-0.09506,fadfed1cb37e,0,0,1,0,0,0,1
+141,PAT_IM-0141,141_IM-0141-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.61061,0.20036,0.10588,1.0,0.0,0.252,-0.07568,6b0875375c01,0,0,0,0,0,0,1
+142,PAT_IM-0142,142_IM-0142-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.65043,0.18564,0.03137,1.0,0.0,0.379,0.0204,2d0366f31c5f,0,0,0,0,0,0,1
+143,PAT_IM-0143,143_IM-0143-4001.jpg,val,False,calcinosis|granulomatous disease,L,2048,2244,1.0957,None,False,0.58484,0.26476,0.0,1.0,0.0,0.111,0.01035,7158048ff621,0,1,0,0,0,0,1
+144,PAT_IM-0144,144_IM-0144-4001.jpg,train,False,airspace disease|lung|pulmonary atelectasis,L,2048,2496,1.2188,None,False,0.70675,0.21928,0.0,1.0,0.0,0.105,-0.01706,ba59c0de156f,0,0,0,0,0,0,1
+145,PAT_IM-0145,145_IM-0145-4001.jpg,train,False,costophrenic angle|infiltrate|pleural effusion,L,2496,2048,0.8205,None,False,0.66732,0.2527,0.0,1.0,0.001,0.187,-0.10204,d15efd318053,1,1,0,0,1,0,0
+146,PAT_IM-0146,146_IM-0146-4001.jpg,train,False,expansile bone lesions|lung|technical quality of image unsatisfactory,L,2048,2500,1.2207,None,False,0.52476,0.23904,0.0,1.0,0.005,0.306,-0.04627,b4404635891d,0,1,0,0,0,0,1
+147,PAT_IM-0147,147_IM-0147-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.64071,0.22968,0.01176,1.0,0.0,0.241,0.01852,b5c96568e435,1,0,0,0,0,0,1
+149,PAT_IM-0149,149_IM-0149-4001.jpg,train,True,normal,L,2084,2048,0.9827,None,False,0.60013,0.25961,0.0,1.0,0.013,0.092,0.04962,0e6b414cb69c,0,0,0,0,0,0,1
+150,PAT_IM-0150,150_IM-0150-4001.jpg,train,False,no indexing,L,2048,2474,1.208,None,False,0.65387,0.21428,0.0,1.0,0.063,0.205,-0.041,6400a17256ae,0,0,0,0,0,0,1
+151,PAT_IM-0151,151_IM-0151-4001.jpg,val,False,no indexing,L,2496,2048,0.8205,None,False,0.70114,0.18803,0.11765,1.0,0.0,0.269,0.00473,8e0043354959,0,0,0,0,0,0,1
+152,PAT_IM-0152,152_IM-0152-4001.jpg,train,False,"aorta|cardiomegaly|deformity|fractures, bone",L,2048,2055,1.0034,None,False,0.60722,0.21432,0.16863,1.0,0.0,0.281,0.07994,fd81fa256f7d,0,0,1,0,0,0,1
+153,PAT_IM-0153,153_IM-0153-4001.jpg,val,False,"catheters, indwelling|pleural effusion",L,2048,2496,1.2188,None,False,0.67578,0.17756,0.07843,1.0,0.0,0.202,0.0063,1c7ac8265da4,0,1,0,0,0,0,1
+154,PAT_IM-0154,154_IM-0154-4001.jpg,train,True,normal,L,2128,2048,0.9624,None,False,0.49151,0.29784,0.0,1.0,11.367,0.142,-0.03564,f5d36f40ee2a,0,0,0,0,0,0,1
+155,PAT_IM-0155,155_IM-0155-4001.jpg,train,False,aorta|calcinosis,L,2048,2496,1.2188,None,False,0.59661,0.20673,0.0,1.0,0.0,0.297,0.03727,ff1ffa066239,1,0,0,0,0,0,1
+157,PAT_IM-0157,157_IM-0157-4001.jpg,val,True,normal,L,2048,2496,1.2188,None,False,0.63319,0.20525,0.0,1.0,0.002,0.208,0.01915,bc95f73ddfaf,0,0,0,0,0,0,1
+158,PAT_IM-0158,158_IM-0158-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.65755,0.1731,0.12549,1.0,0.0,0.204,0.00254,f6dfdf4d4ac3,0,0,0,0,0,0,1
+159,PAT_IM-0159,159_IM-0159-4001.jpg,test,False,osteophyte,L,2049,2048,0.9995,None,False,0.57327,0.25075,0.0,1.0,4.093,0.136,-0.04357,b58bfc6d0253,1,1,1,0,0,0,1
+160,PAT_IM-0160,160_IM-0160-4001.jpg,train,False,infiltrate|opacity,L,2496,2048,0.8205,None,False,0.74433,0.18443,0.03137,1.0,0.0,0.184,-0.06686,4fef3b40154b,1,1,0,0,0,0,1
+161,PAT_IM-0161,161_IM-0161-4001.jpg,test,False,"catheters, indwelling|lung|pulmonary atelectasis",L,2048,2048,1.0,None,False,0.62416,0.28271,0.0,1.0,0.13,0.257,-0.03364,a710a991f487,1,0,0,0,0,0,1
+162,PAT_IM-0162,162_IM-0162-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.61255,0.16447,0.10196,1.0,0.0,0.271,-0.02715,c78cc27e4e8c,0,0,0,0,0,0,1
+163,PAT_IM-0163,163_IM-0163-4001.jpg,train,False,calcinosis|technical quality of image unsatisfactory,L,2496,2048,0.8205,None,False,0.64266,0.24289,0.0,1.0,0.0,0.171,-0.054,d2e70418c2cf,0,1,0,0,0,0,1
+164,PAT_IM-0164,164_IM-0164-4001.jpg,val,True,normal,L,2048,2496,1.2188,None,False,0.66971,0.15625,0.19216,1.0,0.0,0.187,0.01657,d3546c296f2e,0,0,0,0,0,0,1
+165,PAT_IM-0165,165_IM-0165-4001.jpg,train,False,arthritis|atherosclerosis|calcified granuloma|cicatrix,L,2048,2048,1.0,None,False,0.43722,0.30487,0.0,1.0,6.401,0.227,0.00625,38185b86f619,0,1,0,1,0,0,1
+166,PAT_IM-0166,166_IM-0166-4001.jpg,train,False,calcified granuloma|calcinosis|spine,L,2494,2048,0.8212,None,False,0.73981,0.22266,0.0,1.0,0.0,0.398,0.0293,d5ad86f4c3b6,0,0,0,0,0,0,1
+167,PAT_IM-0167,167_IM-0167-4001.jpg,test,False,calcified granuloma,L,2048,2054,1.0029,None,False,0.54363,0.2315,0.0,1.0,0.022,0.054,-0.0144,d627aaad3e3e,1,0,0,0,0,0,1
+168,PAT_IM-0168,168_IM-0168-4001.jpg,val,False,"fractures, bone|lumbar vertebrae|thoracic vertebrae",L,2075,2048,0.987,None,False,0.5897,0.22789,0.0,1.0,0.001,0.078,0.01887,a928ba0336f1,1,0,0,0,0,0,0
+169,PAT_IM-0169,169_IM-0169-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.53154,0.25838,0.09412,1.0,0.0,0.255,-0.06852,e877c7653acf,0,0,0,0,0,0,1
+170,PAT_IM-0170,170_IM-0170-4001.jpg,train,False,lung|technical quality of image unsatisfactory,L,2048,2474,1.208,None,False,0.6587,0.25836,0.0,1.0,0.011,0.09,-0.06239,fe539990986b,0,0,0,0,0,0,1
+171,PAT_IM-0171,171_IM-0171-4001.jpg,train,True,normal,L,2048,2494,1.2178,None,False,0.63558,0.22981,0.0,1.0,0.0,0.245,0.02894,a22675b1cd35,0,0,0,0,0,0,0
+172,PAT_IM-0172,172_IM-0172-4001.jpg,train,False,aorta|deformity|diaphragm|spine,L,2048,2501,1.2212,None,False,0.53711,0.28064,0.0,1.0,7.036,0.325,0.0972,ba8399b7a894,0,1,0,0,0,0,1
+173,PAT_IM-0173,173_IM-0173-4001.jpg,train,False,calcinosis|lung,L,2496,2048,0.8205,None,False,0.69162,0.20184,0.09412,1.0,0.0,0.236,0.06375,16300c6b5a40,1,0,1,0,0,0,1
+174,PAT_IM-0174,174_IM-0174-4001.jpg,train,False,"catheters, indwelling|deformity",L,2048,2496,1.2188,None,False,0.64888,0.18788,0.0,1.0,0.0,0.231,-0.03164,348ef06038b0,1,1,0,0,0,0,1
+175,PAT_IM-0175,175_IM-0175-4001.jpg,train,False,aorta|cardiomegaly|costophrenic angle|diaphragm|infiltrate|opacity|pulmonary atelectasis,L,2048,2075,1.0132,None,False,0.75185,0.189,0.20392,1.0,0.0,0.083,-0.01359,d180391e786f,1,1,0,0,1,0,1
+176,PAT_IM-0176,176_IM-0176-4001.jpg,train,True,normal,L,2048,2077,1.0142,None,False,0.56739,0.22651,0.0,1.0,0.0,0.179,0.00628,253ec0322d07,0,0,0,0,0,0,1
+177,PAT_IM-0177,177_IM-0177-4001.jpg,train,False,calcified granuloma|calcinosis|cardiomegaly|costophrenic angle|opacity|pleural effusion|pulmonary atelectasis,L,2048,2496,1.2188,None,False,0.63998,0.21186,0.0,1.0,0.0,0.099,0.06512,ec32b95dcb59,1,1,1,0,1,0,1
+178,PAT_IM-0178,178_IM-0178-4001.jpg,train,False,"airspace disease|atherosclerosis|lung diseases, interstitial|markings|opacity",L,2496,2048,0.8205,None,False,0.56741,0.24345,0.03137,1.0,0.0,0.274,-0.10053,c00bcb5ba6b3,1,1,0,1,0,0,1
+179,PAT_IM-0179,179_IM-0179-4001.jpg,test,False,no indexing,L,2050,2048,0.999,None,False,0.75203,0.19956,0.17255,1.0,0.0,0.013,0.01707,e5f5f12d86c9,0,0,0,0,0,0,1
+181,PAT_IM-0181,181_IM-0181-4001.jpg,train,False,diaphragmatic eventration,L,2072,2048,0.9884,None,False,0.58537,0.22634,0.0,1.0,0.004,0.077,-0.03535,dae514ab91eb,0,1,0,0,0,0,1
+182,PAT_IM-0182,182_IM-0182-4001.jpg,test,False,infiltrate|opacity,L,2048,2496,1.2188,None,False,0.68249,0.1626,0.09804,1.0,0.0,0.277,-0.05994,f6f592cbe701,1,0,0,0,0,0,1
+183,PAT_IM-0183,183_IM-0183-4001.jpg,test,False,airspace disease|lung|markings|opacity|spine,L,2209,2048,0.9271,None,False,0.57354,0.24496,0.0,1.0,0.026,0.211,-0.00316,1d2a61cbddbd,0,1,0,0,0,0,1
+184,PAT_IM-0184,184_IM-0184-4001.jpg,train,False,nodule,L,2048,2076,1.0137,None,False,0.44706,0.28944,0.0,1.0,13.316,0.275,0.00271,b615e0abf504,0,1,0,1,0,0,1
+185,PAT_IM-0185,185_IM-0185-4001.jpg,train,False,lung|markings|opacity,L,2048,2048,1.0,None,False,0.64851,0.25133,0.0,1.0,0.0,0.239,-0.0704,c760f448d2c9,0,0,0,0,0,0,1
+186,PAT_IM-0186,186_IM-0186-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.71346,0.16185,0.17647,1.0,0.0,0.108,-0.01689,f259b7ac4f31,0,0,0,0,0,0,1
+187,PAT_IM-0187,187_IM-0187-4001.jpg,train,False,aorta|granulomatous disease,L,2048,2496,1.2188,None,False,0.61294,0.22902,0.0,1.0,0.005,0.181,-0.03353,88952946089d,0,0,0,0,0,0,1
+188,PAT_IM-0188,188_IM-0188-4001.jpg,train,False,airspace disease|pleural effusion|pulmonary atelectasis,L,2049,2048,0.9995,None,False,0.50356,0.27668,0.0,1.0,8.992,0.127,-0.14674,ddef0a135ede,1,1,0,0,0,0,1
+189,PAT_IM-0189,189_IM-0189-4001.jpg,train,False,cicatrix|opacity|pulmonary atelectasis|spine,L,2048,2048,1.0,None,False,0.61414,0.28236,0.0,1.0,0.0,0.081,-0.02386,123bda4095e2,1,1,0,1,0,0,1
+190,PAT_IM-0190,190_IM-0190-4001.jpg,train,True,normal,L,2048,2326,1.1357,None,False,0.68571,0.20288,0.21176,1.0,0.0,0.281,0.04916,38e956cd1ab5,0,0,0,0,0,0,1
+191,PAT_IM-0191,191_IM-0191-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.67055,0.15973,0.17647,1.0,0.0,0.148,-0.01326,c96f8bb6ae6c,0,0,0,0,0,0,1
+192,PAT_IM-0192,192_IM-0192-4001.jpg,train,False,lung|thoracic vertebrae,L,2048,2054,1.0029,None,False,0.56978,0.2606,0.0,1.0,0.064,0.273,-0.01785,9d8368e251f8,0,0,0,0,0,0,1
+193,PAT_IM-0193,193_IM-0193-4001.jpg,train,False,thoracic vertebrae,L,2048,2048,1.0,None,False,0.57048,0.2434,0.0,1.0,0.001,0.283,0.0475,5bd6fae0905a,0,0,0,1,0,0,1
+194,PAT_IM-0194,194_IM-0194-4001.jpg,train,False,airspace disease|infiltrate|pulmonary atelectasis,L,2048,2496,1.2188,None,False,0.71811,0.14921,0.10196,1.0,0.0,0.244,0.02396,d270a03afa30,1,1,0,0,0,0,1
+195,PAT_IM-0195,195_IM-0195-4001.jpg,train,True,normal,L,2059,2048,0.9947,None,False,0.56352,0.24199,0.0,1.0,0.082,0.093,0.01516,b53cfdb9e9c0,0,0,0,0,0,0,1
+196,PAT_IM-0196,196_IM-0196-4001.jpg,train,True,normal,L,2049,2048,0.9995,None,False,0.58589,0.2865,0.01569,1.0,0.0,0.048,-0.02999,15183de2f2cc,0,0,0,0,0,0,1
+197,PAT_IM-0197,197_IM-0197-4001.jpg,train,False,calcified granuloma|lung,L,2079,2048,0.9851,None,False,0.53574,0.23712,0.0,1.0,0.012,0.21,0.03768,6129046c4bf4,0,1,0,0,0,0,1
+200,PAT_IM-0200,200_IM-0200-4001.jpg,train,True,normal,L,2499,2048,0.8195,None,False,0.56123,0.2238,0.01176,1.0,0.0,0.188,-0.00409,6e14ea245eae,0,0,0,0,0,0,1
+201,PAT_IM-0201,201_IM-0201-4001.jpg,train,False,"aorta, thoracic|atherosclerosis|opacity|pulmonary atelectasis|thoracic vertebrae",L,2048,2048,1.0,None,False,0.75008,0.20384,0.18431,1.0,0.0,0.006,-0.06649,f06888c0841e,0,1,0,0,0,0,1
+202,PAT_IM-0202,202_IM-0202-4001.jpg,test,False,cardiomegaly|opacity|pleural effusion|pulmonary congestion,L,2048,2494,1.2178,None,False,0.63312,0.28353,0.00392,1.0,0.0,0.076,-0.00886,3fa3a381ba2c,0,0,1,0,0,0,1
+203,PAT_IM-0203,203_IM-0203-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.67772,0.21838,0.0,1.0,0.0,0.144,-0.02416,2be8e9e33715,0,0,0,0,0,0,1
+204,PAT_IM-0204,204_IM-0204-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.54477,0.24398,0.0,1.0,0.0,0.276,-0.13074,04f83db0fe77,0,0,0,0,0,0,1
+205,PAT_IM-0205,205_IM-0205-4001.jpg,train,False,diaphragm,L,2048,2496,1.2188,None,False,0.64684,0.24464,0.0,1.0,0.0,0.139,0.03462,6ee6912f72de,0,1,0,0,0,0,1
+206,PAT_IM-0206,206_IM-0206-4001.jpg,val,False,aorta|arthritis|cardiomegaly|density|nodule,L,2432,2048,0.8421,None,False,0.73978,0.20333,0.07059,1.0,0.0,0.242,0.01989,b30e2c658bf6,1,1,0,0,0,0,1
+207,PAT_IM-0207,207_IM-0207-4001.jpg,train,True,normal,L,2048,2051,1.0015,None,False,0.69626,0.21244,0.1098,1.0,0.0,0.061,0.06996,15b957d37bd9,0,0,0,0,0,0,1
+208,PAT_IM-0208,208_IM-0208-4001.jpg,train,True,normal,L,2084,2048,0.9827,None,False,0.53961,0.25963,0.0,1.0,0.133,0.291,0.0658,8d27fcf43e61,0,0,0,0,0,0,1
+209,PAT_IM-0209,209_IM-0209-4001.jpg,train,False,aorta|calcinosis,L,2048,2496,1.2188,None,False,0.65835,0.22521,0.0,1.0,0.0,0.136,-0.02154,3f9c19c7b3b3,0,0,0,0,0,0,1
+210,PAT_IM-0210,210_IM-0210-4001.jpg,train,False,cicatrix|surgical instruments,L,2048,2048,1.0,None,False,0.49205,0.25833,0.0,1.0,0.004,0.069,0.1265,93b24b7f38e6,1,0,0,0,0,0,1
+211,PAT_IM-0211,211_IM-0211-4001.jpg,train,True,normal,L,2048,2480,1.2109,None,False,0.54877,0.24315,0.0,1.0,0.051,0.196,0.02572,66dc7fee4f36,0,0,0,0,0,0,1
+212,PAT_IM-0212,212_IM-0212-4001.jpg,train,False,"fractures, bone|lung, hyperlucent",L,2048,2496,1.2188,None,False,0.58742,0.17907,0.0,1.0,0.0,0.278,-0.1107,7de183c0369e,1,1,0,1,0,0,1
+215,PAT_IM-0215,215_IM-0215-4001.jpg,train,False,calcified granuloma|cardiomegaly|granulomatous disease|scoliosis,L,2141,2048,0.9566,None,False,0.56122,0.26111,0.0,1.0,5.842,0.272,0.01262,0e2f56679204,1,0,0,0,0,0,1
+216,PAT_IM-0216,216_IM-0216-4001.jpg,test,False,cardiac shadow|cardiomegaly|pulmonary atelectasis,L,2048,2496,1.2188,None,False,0.64333,0.21152,0.0,1.0,0.004,0.199,0.03145,609d10c22dd8,0,0,0,0,0,0,1
+217,PAT_IM-0217,217_IM-0217-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.72712,0.16985,0.13333,1.0,0.0,0.183,0.04115,cd8754c34227,0,0,0,0,0,0,1
+218,PAT_IM-0218,218_IM-0218-4001.jpg,test,False,"calcinosis|lung|opacity|pulmonary disease, chronic obstructive",L,2048,2494,1.2178,None,False,0.60861,0.25778,0.0,1.0,0.005,0.226,0.08485,49811febd685,0,0,0,0,0,0,1
+219,PAT_IM-0219,219_IM-0219-4001.jpg,train,True,normal,L,2051,2048,0.9985,None,False,0.62491,0.22311,0.0,1.0,0.0,0.309,0.05889,56558a10f92f,0,0,0,0,0,0,1
+220,PAT_IM-0220,220_IM-0220-4001.jpg,val,False,"catheters, indwelling|nodule",L,2049,2048,0.9995,None,False,0.47186,0.30095,0.0,1.0,10.712,0.269,0.0284,f61f588481e0,1,0,1,0,0,0,1
+221,PAT_IM-0221,221_IM-0221-4001.jpg,val,False,atherosclerosis|costophrenic angle|spondylosis,L,2048,2048,1.0,None,False,0.6955,0.2359,0.1098,1.0,0.0,0.063,-0.00658,1a931b221bea,1,0,0,0,1,0,1
+222,PAT_IM-0222,222_IM-0222-4001.jpg,val,True,normal,L,2048,2496,1.2188,None,False,0.65569,0.23844,0.0,1.0,0.0,0.081,-0.01649,e4dbbbf975dc,0,0,0,0,0,0,1
+223,PAT_IM-0223,223_IM-0223-4001.jpg,train,False,markings,L,2048,2675,1.3062,None,False,0.661,0.2232,0.04706,1.0,0.0,0.251,0.1014,596fc48228a4,0,0,0,0,0,0,1
+224,PAT_IM-0224,224_IM-0224-4001.jpg,test,True,normal,L,2048,2496,1.2188,None,False,0.65839,0.15511,0.18824,1.0,0.0,0.306,-0.03007,a976db9cccfb,0,1,0,0,0,0,1
+225,PAT_IM-0225,225_IM-0225-4001.jpg,val,True,normal,L,2198,2048,0.9318,None,False,0.65647,0.2187,0.12549,1.0,0.0,0.065,0.04042,91c37d6f3624,0,0,0,0,0,0,1
+226,PAT_IM-0226,226_IM-0226-4001.jpg,train,True,normal,L,2048,2051,1.0015,None,False,0.54026,0.2528,0.0,1.0,0.002,0.295,0.039,e00190db1f18,0,0,0,0,0,0,1
+227,PAT_IM-0227,227_IM-0227-4001.jpg,val,False,cardiomegaly|opacity|pleural effusion|pulmonary congestion|pulmonary edema,L,2048,2494,1.2178,None,False,0.66379,0.21775,0.0,1.0,0.0,0.259,0.03413,6094c31d1ad2,0,0,1,0,0,0,1
+228,PAT_IM-0228,228_IM-0228-4001.jpg,train,False,subcutaneous emphysema|surgical instruments,L,2048,2048,1.0,None,False,0.6719,0.22494,0.12941,1.0,0.0,0.139,-0.04219,82c93019367f,1,1,0,0,0,0,1
+229,PAT_IM-0229,229_IM-0229-4001.jpg,train,False,calcinosis|nodule,L,2048,2048,1.0,None,False,0.48851,0.27188,0.00392,1.0,0.0,0.035,0.04187,643e3625d795,0,1,0,0,0,0,1
+230,PAT_IM-0230,230_IM-0230-4001.jpg,train,False,nodule,L,2048,2474,1.208,None,False,0.62251,0.23678,0.0,1.0,2.582,0.124,0.01204,b08963eacf91,0,0,0,0,0,0,1
+233,PAT_IM-0233,233_IM-0233-4001.jpg,train,False,costophrenic angle|deformity|density|diaphragm|diaphragmatic eventration|markings|opacity|pulmonary atelectasis|technical quality of image unsatisfactory,L,2048,2048,1.0,None,False,0.5985,0.24225,0.08235,1.0,0.0,0.123,-0.03128,b266d0f9c066,1,1,0,1,1,0,1
+234,PAT_IM-0234,234_IM-0234-4001.jpg,test,True,normal,L,2474,2048,0.8278,None,False,0.69521,0.21633,0.0,1.0,0.002,0.097,-0.02404,7d9bb3d869c2,0,0,0,0,0,0,1
+236,PAT_IM-0236,236_IM-0236-4001.jpg,train,True,normal,L,2048,2495,1.2183,None,False,0.52159,0.26903,0.0,1.0,0.183,0.352,0.05957,7079167ef43d,0,0,0,0,0,0,1
+237,PAT_IM-0237,237_IM-0237-4001.jpg,train,False,calcified granuloma|thoracic vertebrae,L,2048,2496,1.2188,None,False,0.61774,0.21506,0.0,1.0,0.003,0.356,0.02395,4ff90837c4c8,0,1,0,0,0,0,1
+238,PAT_IM-0238,238_IM-0238-4001.jpg,test,True,normal,L,2048,2496,1.2188,None,False,0.71626,0.15697,0.24706,1.0,0.0,0.123,-0.00503,b818549ff34f,0,0,0,0,0,0,1
+239,PAT_IM-0239,239_IM-0239-4001.jpg,train,True,normal,L,2048,2155,1.0522,None,False,0.52389,0.26373,0.0,1.0,0.273,0.222,0.04259,4eeee41ccfd7,0,0,0,0,0,0,1
+240,PAT_IM-0240,240_IM-0240-4001.jpg,train,False,calcinosis|cicatrix,L,2135,2048,0.9593,None,False,0.56075,0.23613,0.0,1.0,0.01,0.09,0.07157,8606aa375caf,0,1,0,1,0,0,1
+241,PAT_IM-0241,241_IM-0241-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.62762,0.19829,0.0902,1.0,0.0,0.321,0.01758,f7030b1804eb,0,0,0,0,0,0,1
+242,PAT_IM-0242,242_IM-0242-4001.jpg,val,True,normal,L,2273,2048,0.901,None,False,0.66294,0.21156,0.07059,1.0,0.0,0.086,0.0188,41728dc1b911,0,0,0,0,0,0,1
+243,PAT_IM-0243,243_IM-0243-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.63077,0.20947,0.0,1.0,0.0,0.122,-0.13964,7d8fa04bfe2a,0,0,0,0,0,0,1
+244,PAT_IM-0244,244_IM-0244-4001.jpg,test,True,normal,L,2048,2496,1.2188,None,False,0.68253,0.17652,0.01176,1.0,0.0,0.122,-0.05497,e01f2711a78e,0,0,0,0,0,0,1
+245,PAT_IM-0245,245_IM-0245-4001.jpg,train,False,airspace disease|pneumonia,L,2048,2496,1.2188,None,False,0.64482,0.22492,0.0,1.0,0.0,0.218,0.03073,279b2d47eab7,1,0,0,0,0,0,1
+246,PAT_IM-0246,246_IM-0246-4001.jpg,train,True,normal,L,2048,2486,1.2139,None,False,0.61135,0.28531,0.0,1.0,0.188,0.398,-0.0031,ad6b5a7de1ec,0,0,0,0,0,0,1
+247,PAT_IM-0247,247_IM-0247-4001.jpg,test,True,normal,L,2050,2048,0.999,None,False,0.60839,0.19248,0.15294,1.0,0.0,0.24,0.00331,073536f39b68,0,0,0,0,0,0,1
+248,PAT_IM-0248,248_IM-0248-4001.jpg,train,False,calcified granuloma,L,2022,2022,1.0,None,False,0.78606,0.16052,0.01176,1.0,0.0,0.312,0.03274,aae3befa1a51,0,1,0,0,0,0,1
+249,PAT_IM-0249,249_IM-0249-4001.jpg,train,False,mass,L,2048,2496,1.2188,None,False,0.65224,0.17285,0.0,1.0,0.0,0.168,-0.06588,2410d9e38dd1,0,1,0,0,0,0,1
+250,PAT_IM-0250,250_IM-0250-4001.jpg,train,False,spine,L,2048,2051,1.0015,None,False,0.64399,0.21126,0.18431,1.0,0.0,0.066,0.04253,1c3e15aca5d6,0,0,0,0,0,0,1
+251,PAT_IM-0251,251_IM-0251-4001.jpg,test,False,granulomatous disease|lung,L,2048,2496,1.2188,None,False,0.6323,0.21038,0.00392,1.0,0.0,0.12,0.04101,17c744ac7ce8,0,0,0,0,1,0,1
+252,PAT_IM-0252,252_IM-0252-4001.jpg,val,True,normal,L,2048,2048,1.0,None,False,0.49318,0.28208,0.0,1.0,0.141,0.146,0.01512,9d61e53eafbc,0,0,0,0,0,0,1
+253,PAT_IM-0253,253_IM-0253-4001.jpg,train,False,"catheters, indwelling|pneumothorax",L,2496,2048,0.8205,None,False,0.5856,0.22848,0.00784,1.0,0.0,0.25,-0.0226,09ee8a9b0778,1,0,0,0,0,0,1
+254,PAT_IM-0254,254_IM-0254-4001.jpg,train,False,osteophyte,L,2496,2048,0.8205,None,False,0.72052,0.18969,0.0,1.0,0.0,0.135,0.00359,1101d92ef144,0,0,0,0,0,0,1
+255,PAT_IM-0255,255_IM-0255-4001.jpg,test,True,normal,L,2048,2496,1.2188,None,False,0.66954,0.18312,0.02353,1.0,0.0,0.155,-0.02179,e2a119729151,0,0,0,0,0,0,1
+256,PAT_IM-0256,256_IM-0256-4001.jpg,train,False,cicatrix|sutures,L,2048,2089,1.02,None,False,0.58713,0.27543,0.0,1.0,7.318,0.061,0.07567,241b2545b9ca,1,0,0,0,0,0,1
+257,PAT_IM-0257,257_IM-0257-4001.jpg,train,False,opacity,L,2048,2496,1.2188,None,False,0.70568,0.15938,0.0,1.0,0.0,0.254,0.02555,2003532137de,0,0,0,0,0,0,1
+258,PAT_IM-0258,258_IM-0258-4001.jpg,train,False,"diaphragm|lung|pulmonary disease, chronic obstructive|spine",L,2525,2048,0.8111,None,False,0.48864,0.30187,0.0,1.0,5.603,0.106,-0.05878,d72c8645e889,0,0,0,0,0,0,1
+259,PAT_IM-0259,259_IM-0259-4001.jpg,train,True,normal,L,2054,2048,0.9971,None,False,0.55043,0.24123,0.0,1.0,0.175,0.149,0.06451,c42f5334dc38,0,0,0,0,0,0,1
+260,PAT_IM-0260,260_IM-0260-4001.jpg,train,False,cysts|lucency|medical device|sclerosis,L,2048,2496,1.2188,None,False,0.62089,0.17178,0.12941,1.0,0.0,0.174,-0.0259,93f13f2de4d0,1,1,0,0,0,0,1
+261,PAT_IM-0261,261_IM-0261-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.59359,0.28149,0.0,1.0,0.0,0.104,0.03617,92d675be4ca7,0,0,0,0,0,0,1
+262,PAT_IM-0262,262_IM-0262-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.62586,0.25538,0.0,1.0,0.02,0.237,-0.00394,da1991e62fe3,0,0,0,0,0,0,1
+264,PAT_IM-0264,264_IM-0264-4001.jpg,test,True,normal,L,2048,2496,1.2188,None,False,0.69947,0.16064,0.02745,1.0,0.0,0.134,-0.02733,04a47731cb51,0,0,0,0,0,0,1
+266,PAT_IM-0266,266_IM-0266-4001.jpg,train,False,atherosclerosis|cardiomegaly,L,2048,2494,1.2178,None,False,0.56301,0.27478,0.0,1.0,0.008,0.239,-0.16589,38e294eabb61,0,0,0,0,0,0,1
+267,PAT_IM-0267,267_IM-0267-4001.jpg,train,False,airspace disease|pleural effusion|spine,L,2496,2048,0.8205,None,False,0.68814,0.22087,0.0,1.0,0.0,0.207,-0.1041,b79dd53514fd,0,0,1,0,0,0,1
+268,PAT_IM-0268,268_IM-0268-4001.jpg,train,False,opacity|pneumonia,L,2048,2048,1.0,None,False,0.5091,0.30339,0.0,1.0,0.016,0.247,-0.14918,3c3692b16110,0,1,0,0,0,0,1
+269,PAT_IM-0269,269_IM-0269-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.54026,0.27834,0.0,1.0,0.0,0.118,0.04917,7cac80e3a111,0,0,0,0,0,0,1
+270,PAT_IM-0270,270_IM-0270-4001.jpg,test,True,normal,L,2051,2048,0.9985,None,False,0.55425,0.30034,0.0,1.0,10.432,0.171,-0.10844,b8d83f624ad0,0,0,0,0,0,0,1
+271,PAT_IM-0271,271_IM-0271-4001.jpg,val,True,normal,L,2048,2048,1.0,None,False,0.56787,0.23946,0.08627,1.0,0.0,0.317,0.00917,575f57d75f45,0,0,0,0,0,0,1
+272,PAT_IM-0272,272_IM-0272-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.69468,0.22651,0.01961,1.0,0.0,0.167,-0.12147,d5ddc8ca1199,0,0,0,0,0,0,1
+273,PAT_IM-0273,273_IM-0273-4001.jpg,train,False,cardiomegaly|diaphragm|markings|pulmonary congestion,L,2048,2048,1.0,None,False,0.6778,0.249,0.12549,1.0,0.0,0.007,-0.02288,8cff12c22f47,1,1,0,0,0,0,1
+274,PAT_IM-0274,274_IM-0274-4001.jpg,val,False,"aorta, thoracic|calcinosis|deformity|thoracic vertebrae",L,2048,2496,1.2188,None,False,0.67746,0.15626,0.07451,1.0,0.0,0.163,0.03679,1cb964eb2102,0,0,0,0,0,0,1
+275,PAT_IM-0275,275_IM-0275-4001.jpg,train,True,normal,L,2496,2048,0.8205,None,False,0.72872,0.197,0.0,1.0,0.001,0.25,-0.04655,21cec678d85d,0,0,0,0,0,0,1
+276,PAT_IM-0276,276_IM-0276-4001.jpg,train,True,normal,L,2048,2247,1.0972,None,False,0.4871,0.26672,0.0,1.0,6.877,0.193,0.03497,406240bb3f2b,0,0,0,0,0,0,0
+277,PAT_IM-0277,277_IM-0277-4001.jpg,train,False,cicatrix|density|granuloma,L,2048,2048,1.0,None,False,0.52158,0.28612,0.0,1.0,6.807,0.262,-0.03284,05685cd95a73,0,1,0,1,0,0,1
+278,PAT_IM-0278,278_IM-0278-4001.jpg,train,False,granulomatous disease|nodule|opacity,L,2496,2048,0.8205,None,False,0.67499,0.21675,0.0,1.0,0.0,0.28,0.02619,ae56aeb6bd18,0,0,0,0,0,0,1
+279,PAT_IM-0279,279_IM-0279-4001.jpg,train,True,normal,L,2500,2048,0.8192,None,False,0.57256,0.2399,0.0,1.0,0.01,0.296,0.04575,dd73e89bfa83,0,0,0,0,0,0,1
+280,PAT_IM-0280,280_IM-0280-4001.jpg,test,False,no indexing,L,2496,2048,0.8205,None,False,0.72998,0.15395,0.26667,1.0,0.0,0.226,-0.02145,4ff0dcaa6e67,0,0,0,0,0,0,1
+282,PAT_IM-0282,282_IM-0282-4001.jpg,train,True,normal,L,2048,2061,1.0063,None,False,0.51502,0.27368,0.0,1.0,0.227,0.25,-0.0196,80bb05fc74b6,0,0,0,0,0,0,1
+283,PAT_IM-0283,283_IM-0283-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.69276,0.19437,0.07059,1.0,0.0,0.12,-0.0455,289ea80cfa64,0,0,0,0,0,0,1
+284,PAT_IM-0284,284_IM-0284-4001.jpg,train,True,normal,L,2494,2048,0.8212,None,False,0.60837,0.24279,0.0,1.0,0.001,0.259,0.05977,733b75527798,1,0,1,0,0,0,1
+285,PAT_IM-0285,285_IM-0285-4001.jpg,train,False,aorta|pulmonary atelectasis|surgical instruments,L,2048,2494,1.2178,None,False,0.66243,0.20602,0.0,1.0,0.0,0.223,0.00475,a31506420ec9,1,1,0,0,0,0,1
+286,PAT_IM-0286,286_IM-0286-4001.jpg,train,False,calcinosis,L,2048,2496,1.2188,None,False,0.61908,0.18822,0.0,1.0,0.0,0.381,-0.02691,7966ae044b80,1,0,0,0,0,0,1
+287,PAT_IM-0287,287_IM-0287-4001.jpg,train,True,normal,L,2048,2494,1.2178,None,False,0.61485,0.23308,0.0,1.0,0.007,0.298,-0.01383,bd79aa749b5c,0,0,0,0,0,0,1
+288,PAT_IM-0288,288_IM-0288-4001.jpg,train,False,"density|hernia, hiatal",L,2389,2048,0.8573,None,False,0.61485,0.27408,0.0,1.0,4.586,0.135,0.01967,49f91dfac7ec,0,0,0,0,0,0,1
+289,PAT_IM-0289,289_IM-0289-4001.jpg,train,False,"catheters, indwelling|medical device",L,2474,2048,0.8278,None,False,0.6312,0.25227,0.0,1.0,0.008,0.154,0.13778,09c4acc10c3d,0,1,0,0,0,0,1
+290,PAT_IM-0290,290_IM-0290-4001.jpg,train,False,surgical instruments,L,2048,2048,1.0,None,False,0.50201,0.28672,0.0,1.0,0.017,0.189,-0.03292,0780156e762e,0,1,0,1,0,0,1
+291,PAT_IM-0291,291_IM-0291-4001.jpg,test,True,normal,L,2496,2048,0.8205,None,False,0.63925,0.2434,0.00392,1.0,0.0,0.246,0.05595,6ffed7573ea6,0,0,0,0,0,0,0
+292,PAT_IM-0292,292_IM-0292-4001.jpg,test,False,airspace disease,L,2048,2048,1.0,None,False,0.65718,0.22901,0.02745,1.0,0.0,0.046,-0.00169,4c30b2948867,0,1,0,0,0,0,1
+293,PAT_IM-0293,293_IM-0293-4001.jpg,train,False,deformity|surgical instruments,L,2048,2048,1.0,None,False,0.6626,0.24249,0.01176,1.0,0.0,0.187,0.00166,5b641e82ccb5,0,0,0,0,0,0,1
+294,PAT_IM-0294,294_IM-0294-4001.jpg,train,False,emphysema,L,2048,2496,1.2188,None,False,0.65663,0.15407,0.05882,1.0,0.0,0.204,-0.08804,12c7abb798d5,0,0,0,0,0,0,1
+295,PAT_IM-0295,295_IM-0295-4001.jpg,val,False,"fractures, bone",L,2048,2496,1.2188,None,False,0.73348,0.16441,0.0,1.0,0.0,0.085,-0.03341,18e7e5eb8ee9,1,0,0,0,0,0,1
+296,PAT_IM-0296,296_IM-0296-4001.jpg,test,False,"hernia, hiatal",L,2081,2048,0.9841,None,False,0.58598,0.25807,0.0,1.0,0.009,0.238,0.04619,7e798b6de9fa,0,0,0,0,0,0,1
+297,PAT_IM-0297,297_IM-0297-4001.jpg,train,False,diaphragm|lung|markings|opacity|pulmonary atelectasis|thoracic vertebrae,L,2048,2494,1.2178,None,False,0.67973,0.2174,0.0,1.0,0.0,0.193,0.02565,6a651cf0cdfb,1,0,0,0,0,0,1
+298,PAT_IM-0298,298_IM-0298-4001.jpg,train,True,normal,L,2048,2142,1.0459,None,False,0.49696,0.28624,0.0,1.0,0.009,0.199,-0.02558,bb74f1d0e842,0,0,0,0,0,0,1
+299,PAT_IM-0299,299_IM-0299-4001.jpg,train,False,"hernia, hiatal",L,2048,2051,1.0015,None,False,0.63833,0.25194,0.03137,1.0,0.0,0.096,0.0686,20d5c8f60cf6,0,0,0,0,0,0,1
+300,PAT_IM-0300,300_IM-0300-4001.jpg,train,False,"calcified granuloma|funnel chest|lung|pulmonary disease, chronic obstructive",L,2053,2048,0.9976,None,False,0.54651,0.24265,0.0,1.0,3.686,0.216,-0.01247,55a30c0871ee,1,0,0,0,0,0,1
+301,PAT_IM-0301,301_IM-0301-4001.jpg,test,True,normal,L,2048,2048,1.0,None,False,0.52819,0.25021,0.06275,1.0,0.0,0.156,0.03903,f0b797bdd91e,0,0,0,0,0,0,1
+302,PAT_IM-0302,302_IM-0302-4001.jpg,train,False,scoliosis,L,2048,2048,1.0,None,False,0.62236,0.22904,0.14118,1.0,0.0,0.108,0.04511,6c8d4cf3235f,0,0,0,0,0,0,1
+303,PAT_IM-0303,303_IM-0303-4001.jpg,train,False,diaphragmatic eventration|lung|opacity|pulmonary atelectasis|thickening,L,2048,2131,1.0405,None,False,0.52746,0.25137,0.0,1.0,0.043,0.144,-0.0315,c62a447c3ef0,0,0,1,0,0,0,1
+304,PAT_IM-0304,304_IM-0304-4001.jpg,train,False,calcinosis|lung|pulmonary atelectasis|spinal fusion|technical quality of image unsatisfactory,L,2048,2494,1.2178,None,False,0.64914,0.22844,0.0,1.0,0.0,0.256,-0.0711,215543bad5ba,0,1,0,0,0,0,1
+306,PAT_IM-0306,306_IM-0306-4001.jpg,val,True,normal,L,2048,2112,1.0312,None,False,0.55883,0.23405,0.0,1.0,0.0,0.22,0.02543,96c411507085,0,0,0,0,0,0,1
+307,PAT_IM-0307,307_IM-0307-4001.jpg,train,True,normal,L,2163,2048,0.9468,None,False,0.60288,0.25814,0.0,1.0,0.008,0.274,0.03439,ac94616d38e1,0,0,0,0,0,0,1
+308,PAT_IM-0308,308_IM-0308-4001.jpg,train,False,cicatrix|diaphragm|opacity,L,2496,2048,0.8205,None,False,0.74373,0.19456,0.0,1.0,0.0,0.268,-0.04266,a2a347aa0d41,0,1,0,0,0,0,1
+309,PAT_IM-0309,309_IM-0309-4001.jpg,val,True,normal,L,2048,2048,1.0,None,False,0.65017,0.24436,0.1098,1.0,0.0,0.007,-0.03968,f75ee7c55eea,0,0,0,0,0,0,1
+310,PAT_IM-0310,310_IM-0310-4001.jpg,train,True,normal,L,2048,2474,1.208,None,False,0.57843,0.29265,0.0,1.0,0.079,0.078,0.05962,d46203f8ed12,0,0,0,0,0,0,1
+312,PAT_IM-0312,312_IM-0312-4001.jpg,train,False,no indexing,L,2493,2048,0.8215,None,False,0.70375,0.2205,0.07059,1.0,0.0,0.257,-0.08068,712fed72baac,1,0,0,0,0,0,1
+313,PAT_IM-0313,313_IM-0313-4001.jpg,train,False,atherosclerosis|cardiac shadow|consolidation|opacity|pleural effusion,L,2048,2048,1.0,None,False,0.46024,0.32286,0.0,1.0,14.561,0.185,-0.02798,d11935e6fc16,1,1,0,0,0,0,1
+314,PAT_IM-0314,314_IM-0314-4001.jpg,train,False,lung,L,2048,2496,1.2188,None,False,0.7602,0.14409,0.37255,1.0,0.0,0.079,0.00489,6ed9b362e415,0,0,0,0,0,0,1
+315,PAT_IM-0315,315_IM-0315-4001.jpg,train,False,spinal fusion,L,2496,2048,0.8205,None,False,0.66459,0.19714,0.07059,1.0,0.0,0.182,-0.02348,6725a8264093,0,0,0,0,0,0,1
+316,PAT_IM-0316,316_IM-0316-4001.jpg,test,False,granuloma,L,2048,2117,1.0337,None,False,0.50934,0.26394,0.0,1.0,0.048,0.222,0.00987,6876262c8e89,0,1,0,1,0,0,1
+317,PAT_IM-0317,317_IM-0317-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.62713,0.20872,0.00392,1.0,0.0,0.269,0.0542,871692998d65,0,0,0,0,0,0,1
+318,PAT_IM-0318,318_IM-0318-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.67911,0.20412,0.09804,1.0,0.0,0.103,0.0487,26ed855d7e21,0,0,0,0,0,0,1
+319,PAT_IM-0319,319_IM-0319-4001.jpg,train,True,normal,L,2205,2048,0.9288,None,False,0.57943,0.24806,0.0,1.0,0.118,0.107,0.02314,4aabff9ead03,0,0,0,0,0,0,1
+320,PAT_IM-0320,320_IM-0320-4001.jpg,val,True,normal,L,2433,2048,0.8418,None,False,0.58213,0.25922,0.0,1.0,0.066,0.25,0.05915,2af798e7c23e,0,0,0,0,0,0,1
+321,PAT_IM-0321,321_IM-0321-4001.jpg,train,False,epicardial fat|opacity|pulmonary atelectasis|spine,L,2048,2474,1.208,None,False,0.6442,0.21534,0.0,1.0,0.04,0.125,-0.0139,1353164faf3b,1,0,0,0,0,0,1
+322,PAT_IM-0322,322_IM-0322-4001.jpg,train,False,markings|spine,L,2048,2048,1.0,None,False,0.54606,0.26109,0.0,1.0,0.002,0.079,-0.03136,212f14ba2294,0,0,0,0,0,0,1
+323,PAT_IM-0323,323_IM-0323-4001.jpg,train,False,calcinosis|density|granulomatous disease|thoracic vertebrae,L,2496,2048,0.8205,None,False,0.60621,0.24321,0.0,1.0,0.003,0.14,-0.01398,c70edd921db6,0,1,0,0,0,0,1
+324,PAT_IM-0324,324_IM-0324-4001.jpg,val,True,normal,L,2048,2496,1.2188,None,False,0.72092,0.17702,0.04706,1.0,0.0,0.141,-0.04961,3e7f79307e37,0,0,0,0,0,0,1
+325,PAT_IM-0325,325_IM-0325-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.64839,0.19019,0.0,1.0,0.001,0.119,-0.01436,4b20fc4d180a,0,0,0,0,0,0,1
+326,PAT_IM-0326,326_IM-0326-4001.jpg,train,True,normal,L,2496,2048,0.8205,None,False,0.638,0.25143,0.0,1.0,0.0,0.136,0.01402,3d5f380e8a4d,0,0,0,0,0,0,1
+327,PAT_IM-0327,327_IM-0327-4001.jpg,test,False,cardiomegaly|surgical instruments,L,2048,2048,1.0,None,False,0.61228,0.23915,0.13725,1.0,0.0,0.094,-0.08888,a5b00b4c6976,0,0,0,0,0,0,1
+328,PAT_IM-0328,328_IM-0328-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.71738,0.22668,0.01569,1.0,0.0,0.22,0.05432,042b928ba6ff,0,0,0,0,0,0,1
+329,PAT_IM-0329,329_IM-0329-4001.jpg,test,False,calcinosis|cardiac shadow|emphysema|markings|spondylosis,L,2048,2486,1.2139,None,False,0.56503,0.24844,0.0,1.0,0.285,0.399,0.03667,4bffeee0e40d,0,1,0,0,0,0,1
+330,PAT_IM-0330,330_IM-0330-4001.jpg,train,True,normal,L,2474,2048,0.8278,None,False,0.66026,0.21243,0.0,1.0,0.011,0.074,0.0862,32e1673746fa,0,0,0,0,0,0,1
+331,PAT_IM-0331,331_IM-0331-4001.jpg,test,True,normal,L,2048,2496,1.2188,None,False,0.66454,0.19658,0.01569,1.0,0.0,0.135,-0.0131,069a42e7d159,0,0,0,0,0,0,1
+332,PAT_IM-0332,332_IM-0332-4001.jpg,train,False,opacity,L,2048,2048,1.0,None,False,0.59443,0.27742,0.0,1.0,6.347,0.045,0.07176,d3ff645750e6,1,0,0,0,0,0,1
+333,PAT_IM-0333,333_IM-0333-4001.jpg,train,False,lung,L,2048,2048,1.0,None,False,0.53046,0.2578,0.12549,1.0,0.0,0.049,0.04619,335f6f83e07c,0,0,0,0,0,0,1
+334,PAT_IM-0334,334_IM-0334-4001.jpg,test,False,calcified granuloma|infiltrate|pulmonary atelectasis,L,2496,2048,0.8205,None,False,0.66063,0.18605,0.12941,1.0,0.0,0.234,0.00534,7a784e8b54c5,1,0,0,0,0,0,1
+335,PAT_IM-0335,335_IM-0335-4001.jpg,train,False,"catheters, indwelling",L,2048,2048,1.0,None,False,0.65744,0.22208,0.13333,1.0,0.0,0.031,-0.03445,83d3bd8db411,1,1,0,0,0,0,1
+336,PAT_IM-0336,336_IM-0336-4001.jpg,test,True,normal,L,2048,2496,1.2188,None,False,0.63334,0.23379,0.01176,1.0,0.0,0.112,0.0094,b6288759dd70,0,0,0,0,0,0,1
+337,PAT_IM-0337,337_IM-0337-4001.jpg,val,False,aorta|calcinosis|granuloma|markings|opacity|osteophyte,L,2048,2048,1.0,None,False,0.63226,0.27368,0.0,1.0,0.002,0.078,-0.13171,9800218a42d9,1,0,0,0,0,0,1
+338,PAT_IM-0338,338_IM-0338-4001.jpg,val,True,normal,L,2048,2048,1.0,None,False,0.50419,0.28014,0.0,1.0,10.817,0.053,0.03639,05cc31d2b513,0,0,0,0,0,0,1
+339,PAT_IM-0339,339_IM-0339-4001.jpg,test,True,normal,L,2048,2048,1.0,None,False,0.58741,0.2663,0.0,1.0,0.001,0.207,-0.04513,a143adde33c3,0,0,0,0,0,0,0
+340,PAT_IM-0340,340_IM-0340-4001.jpg,train,False,cardiomegaly|density|diaphragmatic eventration,L,2048,2494,1.2178,None,False,0.68307,0.21458,0.0,1.0,0.0,0.202,-0.07925,79182af3e64f,0,0,0,0,0,0,1
+341,PAT_IM-0341,341_IM-0341-4001.jpg,train,True,normal,L,2157,2048,0.9495,None,False,0.60734,0.20745,0.0902,1.0,0.0,0.203,0.01959,c4d6f6f61440,0,1,0,0,0,0,1
+342,PAT_IM-0342,342_IM-0342-4001.jpg,train,False,"aorta, thoracic|calcified granuloma|cardiomegaly",L,2474,2048,0.8278,None,False,0.68372,0.27769,0.0,1.0,1.565,0.084,-0.02528,77b6f121023e,1,0,0,0,0,0,1
+343,PAT_IM-0343,343_IM-0343-4001.jpg,test,False,"airspace disease|bone diseases, metabolic|consolidation|pulmonary congestion",L,2048,2048,1.0,None,False,0.63848,0.24961,0.00784,1.0,0.0,0.033,-0.08595,7b5df711e35e,0,0,0,0,0,0,1
+344,PAT_IM-0344,344_IM-0344-4001.jpg,val,True,normal,L,2048,2496,1.2188,None,False,0.66515,0.19359,0.0,1.0,0.0,0.126,-0.00288,ed623fdb7f71,0,0,0,0,0,0,0
+345,PAT_IM-0345,345_IM-0345-4001.jpg,val,True,normal,L,2048,2496,1.2188,None,False,0.68161,0.21698,0.01569,1.0,0.0,0.149,-0.00979,7caa70cdad2b,0,0,0,0,0,0,1
+346,PAT_IM-0346,346_IM-0346-4001.jpg,train,True,normal,L,2048,2494,1.2178,None,False,0.58468,0.25803,0.0,1.0,0.004,0.3,-0.18622,dd15628be002,0,0,0,0,0,0,1
+347,PAT_IM-0347,347_IM-0347-4001.jpg,test,False,granulomatous disease|thoracic vertebrae,L,2048,2496,1.2188,None,False,0.63451,0.24598,0.0,1.0,0.003,0.134,0.0131,0090890ff5af,0,0,0,0,0,0,1
+348,PAT_IM-0348,348_IM-0348-4001.jpg,train,True,normal,L,2050,2048,0.999,None,False,0.62654,0.21954,0.07451,1.0,0.0,0.113,0.06012,29b2e291c392,0,0,0,0,0,0,1
+349,PAT_IM-0349,349_IM-0349-4001.jpg,train,False,aorta|cardiomegaly,L,2496,2048,0.8205,None,False,0.68152,0.18197,0.14118,1.0,0.0,0.175,0.00359,b37e22a8d32a,0,0,0,0,0,0,1
+350,PAT_IM-0350,350_IM-0350-4001.jpg,train,False,"hernia, hiatal|opacity",L,2048,2474,1.208,None,False,0.64313,0.24959,0.0,1.0,0.081,0.1,-0.09115,d03d7f74d8e9,1,0,0,0,0,0,1
+351,PAT_IM-0351,351_IM-0351-4001.jpg,val,False,"aorta, thoracic|cicatrix|lung",L,2048,2048,1.0,None,False,0.60928,0.22366,0.14118,1.0,0.0,0.121,0.01103,19856f1b8b0a,0,0,0,0,0,0,1
+352,PAT_IM-0352,352_IM-0352-4001.jpg,test,False,thoracic vertebrae,L,2048,2183,1.0659,None,False,0.57733,0.18576,0.16863,1.0,0.0,0.066,0.01695,66bb98047b0c,0,0,0,0,0,0,1
+353,PAT_IM-0353,353_IM-0353-4001.jpg,train,False,calcinosis|pleural effusion|pulmonary edema,L,2048,2339,1.1421,None,False,0.58017,0.28102,0.0,1.0,0.0,0.077,0.07255,9e8dfd9f66eb,0,1,1,0,0,0,1
+354,PAT_IM-0354,354_IM-0354-4001.jpg,test,True,normal,L,2048,2496,1.2188,None,False,0.65751,0.25495,0.0,1.0,0.0,0.096,0.00341,b2953dcad3cb,0,0,0,0,0,0,1
+355,PAT_IM-0355,355_IM-0355-4001.jpg,test,False,"blister|lung|lung diseases, interstitial|markings",L,2048,2496,1.2188,None,False,0.68418,0.21752,0.0,1.0,0.003,0.219,0.05591,71db90e4db2e,1,1,0,0,0,0,1
+356,PAT_IM-0356,356_IM-0356-4001.jpg,test,True,normal,L,2048,2496,1.2188,None,False,0.66366,0.16747,0.18431,1.0,0.0,0.154,-0.02754,c90ec48be5df,0,0,0,0,0,0,1
+357,PAT_IM-0357,357_IM-0357-4001.jpg,train,False,heart|opacity,L,2496,2048,0.8205,None,False,0.71135,0.18957,0.07451,1.0,0.0,0.086,-0.01497,9f1f71509c9c,0,1,0,0,0,0,1
+358,PAT_IM-0358,358_IM-0358-4001.jpg,val,True,normal,L,2050,2048,0.999,None,False,0.58542,0.26289,0.0,1.0,0.003,0.249,0.06819,552b9e05ccd1,0,0,0,0,0,0,1
+359,PAT_IM-0359,359_IM-0359-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.73828,0.16646,0.21176,1.0,0.0,0.082,-0.02048,9ab824b51d21,0,0,0,0,0,0,1
+360,PAT_IM-0360,360_IM-0360-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.67259,0.24394,0.0,1.0,0.008,0.207,0.00223,fad79cc4b505,0,0,0,0,0,0,1
+361,PAT_IM-0361,361_IM-0361-4001.jpg,val,True,normal,L,2056,2048,0.9961,None,False,0.55954,0.23212,0.0,1.0,0.0,0.183,0.01268,73d8c035ae9f,0,0,0,0,0,0,1
+362,PAT_IM-0362,362_IM-0362-4001.jpg,train,True,normal,L,2496,2048,0.8205,None,False,0.62659,0.18853,0.03529,1.0,0.0,0.247,-0.01465,97d6da9fbc4f,1,1,0,0,0,0,1
+363,PAT_IM-0363,363_IM-0363-4001.jpg,train,True,normal,L,2048,2494,1.2178,None,False,0.58893,0.25599,0.0,1.0,0.0,0.095,0.00223,004f385300f7,0,0,0,0,0,0,1
+364,PAT_IM-0364,364_IM-0364-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.60063,0.23662,0.12157,1.0,0.0,0.041,-0.06803,dc4151b32e45,0,0,0,0,0,0,1
+365,PAT_IM-0365,365_IM-0365-4001.jpg,train,True,normal,L,2225,2048,0.9204,None,False,0.578,0.25595,0.0,1.0,0.034,0.158,-0.04175,7efe0ef01e7f,0,0,0,0,0,0,1
+366,PAT_IM-0366,366_IM-0366-4001.jpg,train,True,normal,L,2496,2048,0.8205,None,False,0.66293,0.22809,0.0,1.0,0.007,0.334,0.02062,7a73b5de6335,0,0,0,0,0,0,1
+367,PAT_IM-0367,367_IM-0367-4001.jpg,train,True,normal,L,2067,2048,0.9908,None,False,0.53144,0.25551,0.0,1.0,5.158,0.203,-0.07006,320e03d99e31,0,0,0,0,0,0,1
+368,PAT_IM-0368,368_IM-0368-4001.jpg,test,True,normal,L,2048,2048,1.0,None,False,0.53706,0.29774,0.0,1.0,0.009,0.17,0.07996,f165a65fde0e,0,0,0,0,0,0,1
+370,PAT_IM-0370,370_IM-0370-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.66168,0.24068,0.0,1.0,0.005,0.099,0.00243,818d3f81f115,0,0,0,0,0,0,1
+371,PAT_IM-0371,371_IM-0371-4001.jpg,train,False,"arthritis|calcinosis|granulomatous disease|lung|pulmonary disease, chronic obstructive",L,2048,2496,1.2188,None,False,0.66691,0.1775,0.15686,1.0,0.0,0.104,-0.02881,63febb20cdc1,0,0,0,0,0,0,1
+372,PAT_IM-0372,372_IM-0372-4001.jpg,train,False,"airspace disease|catheters, indwelling|costophrenic angle|pleural effusion",L,2048,2494,1.2178,None,False,0.63046,0.24581,0.0,1.0,0.001,0.174,0.02275,f9408e110cc6,1,1,0,0,1,0,1
+373,PAT_IM-0373,373_IM-0373-4001.jpg,val,True,normal,L,2494,2048,0.8212,None,False,0.58873,0.24863,0.0,1.0,0.256,0.167,0.04145,5bf9bae6863f,0,0,0,0,0,0,1
+374,PAT_IM-0374,374_IM-0374-4001.jpg,train,False,cardiomegaly|infiltrate|pleural effusion|pulmonary atelectasis,L,2048,2496,1.2188,None,False,0.66378,0.22182,0.02745,1.0,0.0,0.125,-0.01295,3b4d7bbfb103,1,1,0,0,0,0,1
+375,PAT_IM-0375,375_IM-0375-4001.jpg,train,True,normal,L,2496,2048,0.8205,None,False,0.69341,0.22026,0.01176,1.0,0.0,0.205,0.01906,d3b8be7691d5,0,0,0,0,0,0,1
+376,PAT_IM-0376,376_IM-0376-4001.jpg,val,False,no indexing,L,2048,2048,1.0,None,False,0.62024,0.23689,0.0,1.0,0.0,0.164,-0.05369,6f3eb41136bb,0,0,0,0,0,0,1
+377,PAT_IM-0377,377_IM-0377-4001.jpg,train,False,spine,L,2048,2048,1.0,None,False,0.62046,0.2723,0.0,1.0,0.139,0.209,0.11487,28ac0fc37125,0,0,0,0,0,0,1
+378,PAT_IM-0378,378_IM-0378-4001.jpg,train,False,pulmonary atelectasis,L,2048,2495,1.2183,None,False,0.68014,0.18594,0.02745,1.0,0.0,0.055,-0.10842,27ced41945e0,0,1,0,0,0,0,1
+379,PAT_IM-0379,379_IM-0379-4001.jpg,train,False,"calcinosis|cardiomegaly|catheters, indwelling|opacity|pleural effusion",L,2048,2494,1.2178,None,False,0.52865,0.33867,0.0,1.0,0.0,0.186,0.03856,9aff375011dc,0,1,1,0,0,0,1
+380,PAT_IM-0380,380_IM-0380-4001.jpg,train,False,medical device,L,2119,2048,0.9665,None,False,0.60617,0.1916,0.1451,1.0,0.0,0.385,0.01258,f25323a7dcde,0,0,0,0,0,0,1
+382,PAT_IM-0382,382_IM-0382-4001.jpg,val,False,bronchiectasis|bullous emphysema|opacity,L,2496,2048,0.8205,None,False,0.63093,0.23085,0.0,1.0,0.001,0.291,0.04235,056ea9f4815d,1,0,1,0,0,0,1
+383,PAT_IM-0383,383_IM-0383-4001.jpg,val,False,osteophyte,L,2116,2048,0.9679,None,False,0.56148,0.22956,0.0,1.0,0.004,0.281,0.0179,0fce2446af5b,0,0,0,0,0,0,1
+385,PAT_IM-0385,385_IM-0385-4001.jpg,train,True,normal,L,2496,2048,0.8205,None,False,0.71713,0.18976,0.0,1.0,0.0,0.402,-0.02383,1ee3885c8d61,0,0,0,0,0,0,0
+386,PAT_IM-0386,386_IM-0386-4001.jpg,train,False,markings,L,2048,2494,1.2178,None,False,0.69629,0.22186,0.02745,1.0,0.0,0.175,-0.01315,d7e2973e353c,0,0,0,0,0,0,1
+387,PAT_IM-0387,387_IM-0387-4001.jpg,train,False,lung|opacity,L,2048,2496,1.2188,None,False,0.7239,0.17307,0.03529,1.0,0.0,0.129,0.06828,2bd865632808,1,1,0,0,0,0,1
+388,PAT_IM-0388,388_IM-0388-4001.jpg,train,False,aorta|calcinosis|cardiomegaly|mastectomy,L,2048,2048,1.0,None,False,0.49741,0.28325,0.0,1.0,0.012,0.291,0.08542,bb34d4bd541c,0,1,0,0,0,0,1
+389,PAT_IM-0389,389_IM-0389-4001.jpg,train,False,"calcified granuloma|hernia, hiatal",L,2048,2402,1.1729,None,False,0.55268,0.24738,0.0,1.0,0.035,0.162,-0.03644,3f64acc7bd8e,0,1,0,0,0,0,1
+390,PAT_IM-0390,390_IM-0390-4001.jpg,test,False,aorta|spine,L,2048,2048,1.0,None,False,0.49562,0.27869,0.0,1.0,0.014,0.166,0.10273,b15be519e2f1,0,0,0,0,0,0,1
+391,PAT_IM-0391,391_IM-0391-4001.jpg,test,False,lung,L,2048,2051,1.0015,None,False,0.5409,0.28487,0.0,1.0,6.774,0.072,-0.03808,735549fafa3b,0,0,0,0,0,0,1
+392,PAT_IM-0392,392_IM-0392-4001.jpg,train,False,"catheters, indwelling",L,2048,2496,1.2188,None,False,0.66303,0.18641,0.10588,1.0,0.0,0.139,0.03492,0d3831138843,1,0,0,0,0,0,1
+393,PAT_IM-0393,393_IM-0393-4001.jpg,val,True,normal,L,2048,2048,1.0,None,False,0.62638,0.23628,0.09804,1.0,0.0,0.084,0.02748,012c1948dfec,0,0,0,0,0,0,1
+394,PAT_IM-0394,394_IM-0394-4001.jpg,test,False,consolidation|opacity,L,2048,2496,1.2188,None,False,0.72097,0.18909,0.05882,1.0,0.0,0.12,-0.13412,565c8cf963d8,0,1,0,0,0,0,1
+395,PAT_IM-0395,395_IM-0395-4001.jpg,train,False,calcinosis,L,2048,2496,1.2188,None,False,0.70058,0.19099,0.07843,1.0,0.0,0.079,-0.02741,e88ce27ed376,0,0,0,0,0,0,1
+396,PAT_IM-0396,396_IM-0396-4001.jpg,train,False,spine,L,2496,2048,0.8205,None,False,0.64071,0.24192,0.0,1.0,0.0,0.224,0.02257,4b1090b124d1,0,0,0,0,0,0,1
+397,PAT_IM-0397,397_IM-0397-4001.jpg,train,False,density|thoracic vertebrae,L,2048,2048,1.0,None,False,0.66657,0.23304,0.01961,1.0,0.0,0.059,-0.02822,ccae6a258fac,1,0,0,0,1,0,1
+398,PAT_IM-0398,398_IM-0398-4001.jpg,train,False,calcinosis,L,2048,2048,1.0,None,False,0.49949,0.23643,0.00392,1.0,0.0,0.0,0.02642,cb244bb983fa,0,1,0,0,0,0,1
+399,PAT_IM-0399,399_IM-0399-4001.jpg,train,False,spine,L,2048,2494,1.2178,None,False,0.66725,0.21574,0.03922,1.0,0.0,0.066,-0.01411,eb37a25e7853,0,0,0,0,0,0,1
+400,PAT_IM-0400,400_IM-0400-4001.jpg,train,False,calcified granuloma,L,2048,2496,1.2188,None,False,0.64725,0.21388,0.00784,1.0,0.0,0.2,-0.00994,6f13c43a1642,0,1,0,0,0,0,0
+401,PAT_IM-0401,401_IM-0401-4001.jpg,train,False,"costophrenic angle|lung diseases, interstitial|opacity|pleural effusion",L,2496,2048,0.8205,None,False,0.73338,0.19316,0.13333,1.0,0.0,0.182,0.05824,109391d688e0,1,0,0,0,1,0,0
+402,PAT_IM-0402,402_IM-0402-4001.jpg,train,False,no indexing,L,2048,2496,1.2188,None,False,0.66021,0.1852,0.14902,1.0,0.0,0.183,-0.0158,335e2ef733a1,0,0,0,0,0,0,1
+403,PAT_IM-0403,403_IM-0403-4001.jpg,val,False,"fractures, bone",L,2048,2496,1.2188,None,False,0.596,0.24019,0.0,1.0,0.0,0.17,-0.02036,a7ac9d6dcbf1,0,1,0,0,0,0,1
+404,PAT_IM-0404,404_IM-0404-4001.jpg,train,False,foreign bodies|technical quality of image unsatisfactory,L,2048,2496,1.2188,None,False,0.7311,0.13674,0.23922,1.0,0.0,0.15,-0.02697,b629108ff8fd,0,0,0,0,0,0,1
+405,PAT_IM-0405,405_IM-0405-4001.jpg,train,False,lung|technical quality of image unsatisfactory,L,2048,2496,1.2188,None,False,0.68832,0.21296,0.0,1.0,0.0,0.137,-0.01227,4ba32641c462,1,0,0,0,0,0,0
+406,PAT_IM-0406,406_IM-0406-4001.jpg,test,False,calcinosis|granulomatous disease|nodule,L,2452,2048,0.8352,None,False,0.58833,0.25969,0.0,1.0,3.879,0.222,-0.04095,ed1649d614aa,0,1,0,0,0,0,1
+407,PAT_IM-0407,407_IM-0407-4001.jpg,val,True,normal,L,2048,2496,1.2188,None,False,0.65516,0.2123,0.0,1.0,0.001,0.395,-0.01636,d5cbd960a572,0,0,0,0,0,0,1
+408,PAT_IM-0408,408_IM-0408-4001.jpg,train,False,lung|pleural effusion,L,2048,2048,1.0,None,False,0.5777,0.30206,0.0,1.0,0.17,0.22,0.13194,4b8569ad88ae,0,0,1,0,0,0,1
+409,PAT_IM-0409,409_IM-0409-4001.jpg,train,False,calcified granuloma|markings|opacity|pulmonary fibrosis,L,2048,2051,1.0015,None,False,0.62342,0.20736,0.21176,1.0,0.0,0.042,-0.04424,e8478e0e3ccb,1,1,0,0,0,0,1
+410,PAT_IM-0410,410_IM-0410-4001.jpg,train,False,scoliosis|shoulder,L,2050,2048,0.999,None,False,0.48474,0.27361,0.0,1.0,8.293,0.218,0.0108,7c7f2156c116,0,1,0,0,0,0,1
+411,PAT_IM-0411,411_IM-0411-4001.jpg,train,False,arthritis|cicatrix|opacity|pulmonary atelectasis,L,2048,2500,1.2207,None,False,0.47962,0.25038,0.0,1.0,0.128,0.278,0.17576,894a74dcb216,1,1,0,0,0,0,1
+412,PAT_IM-0412,412_IM-0412-4001.jpg,train,False,deformity|nodule|opacity|pulmonary emphysema|pulmonary fibrosis|thoracic vertebrae,L,2048,2496,1.2188,None,False,0.68792,0.16896,0.20784,1.0,0.0,0.379,-0.01287,31312d7206c4,0,1,1,0,0,0,0
+413,PAT_IM-0413,413_IM-0413-4001.jpg,test,True,normal,L,2053,2048,0.9976,None,False,0.51221,0.28314,0.0,1.0,7.683,0.321,-0.02289,adcd0b3dc11c,0,0,0,0,0,0,1
+414,PAT_IM-0414,414_IM-0414-4001.jpg,train,False,scoliosis|spine,L,2117,2048,0.9674,None,False,0.5318,0.24884,0.0,1.0,0.002,0.342,0.01086,aa160a4b5f53,0,0,0,0,0,0,1
+415,PAT_IM-0415,415_IM-0415-4001.jpg,train,False,breast implants,L,2496,2048,0.8205,None,False,0.61354,0.28661,0.0,1.0,0.0,0.083,-0.02862,72d2451cb5b3,0,0,1,0,0,0,1
+416,PAT_IM-0416,416_IM-0416-4001.jpg,val,True,normal,L,2048,2057,1.0044,None,False,0.65869,0.21768,0.11373,1.0,0.0,0.053,-0.04863,7cb7d2de2bf9,0,0,0,0,0,0,1
+417,PAT_IM-0417,417_IM-0417-4001.jpg,test,False,calcified granuloma,L,2048,2455,1.1987,None,False,0.51162,0.26206,0.0,1.0,0.028,0.162,-0.04397,18591f25c4e6,0,0,0,0,0,0,1
+418,PAT_IM-0418,418_IM-0418-4001.jpg,train,False,calcinosis|cardiac shadow|cicatrix|density|pulmonary atelectasis|surgical instruments,L,2048,2051,1.0015,None,False,0.6657,0.2056,0.16863,1.0,0.0,0.031,0.0309,d634771f26b5,1,1,0,0,0,0,1
+419,PAT_IM-0419,419_IM-0419-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.58042,0.25138,0.0,1.0,0.001,0.354,0.14382,38703defa123,0,0,0,0,0,0,1
+420,PAT_IM-0420,420_IM-0420-4001.jpg,train,False,density,L,2048,2496,1.2188,None,False,0.67824,0.21343,0.0,1.0,0.002,0.175,0.06347,559e3278bba2,0,1,0,0,0,0,1
+421,PAT_IM-0421,421_IM-0421-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.68206,0.23473,0.0,1.0,0.006,0.114,0.04041,7da6afbb99b4,0,0,0,0,0,0,1
+422,PAT_IM-0422,422_IM-0422-4001.jpg,val,False,calcified granuloma,L,2048,2048,1.0,None,False,0.60186,0.24842,0.0,1.0,0.071,0.186,-0.0351,c47351261b35,1,0,0,0,0,0,0
+423,PAT_IM-0423,423_IM-0423-4001.jpg,train,False,"airspace disease|catheters, indwelling|lucency|lung|pleural effusion|pneumoperitoneum|pulmonary atelectasis|tube, inserted",L,2048,2474,1.208,None,False,0.6994,0.19234,0.0,1.0,0.0,0.094,0.07909,f19f722c6cf7,1,0,1,0,0,0,1
+425,PAT_IM-0425,425_IM-0425-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.64292,0.23684,0.0,1.0,0.004,0.115,0.01805,b06174ff08dd,0,0,0,0,0,0,1
+426,PAT_IM-0426,426_IM-0426-4001.jpg,train,False,"aorta, thoracic|spine",L,2048,2494,1.2178,None,False,0.59442,0.25469,0.0,1.0,0.007,0.227,0.03627,8211d44d6a72,0,0,0,0,0,0,1
+427,PAT_IM-0427,427_IM-0427-4001.jpg,val,True,normal,L,2048,2496,1.2188,None,False,0.61139,0.2409,0.0,1.0,0.001,0.177,0.02379,8064b06db62f,0,0,0,0,0,0,1
+428,PAT_IM-0428,428_IM-0428-4001.jpg,train,True,normal,L,2048,2440,1.1914,None,False,0.56212,0.23498,0.0,1.0,0.004,0.18,-0.09834,bd2245cf1a48,0,0,0,0,0,0,1
+429,PAT_IM-0429,429_IM-0429-4001.jpg,train,True,normal,L,2048,2051,1.0015,None,False,0.57522,0.22604,0.08627,1.0,0.0,0.269,-0.00654,a8fc8cd6891b,0,0,0,0,0,0,1
+430,PAT_IM-0430,430_IM-0430-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.46209,0.31077,0.0,1.0,12.142,0.147,-0.02377,d9682cb42e6c,0,0,0,0,0,0,1
+431,PAT_IM-0431,431_IM-0431-4001.jpg,test,False,cardiomegaly|osteophyte|technical quality of image unsatisfactory,L,2048,2081,1.0161,None,False,0.56379,0.24353,0.0,1.0,0.006,0.07,0.02525,59af8b32fa55,0,0,0,1,0,0,1
+432,PAT_IM-0432,432_IM-0432-4001.jpg,train,True,normal,L,2052,2048,0.9981,None,False,0.55955,0.27596,0.0,1.0,0.016,0.196,0.04583,4268dc1fa117,0,1,0,0,0,0,1
+433,PAT_IM-0433,433_IM-0433-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.60188,0.18224,0.01569,1.0,0.0,0.291,0.00952,c63ee745fcd7,0,0,0,0,0,0,1
+434,PAT_IM-0434,434_IM-0434-4001.jpg,train,False,calcinosis|diaphragm|lung|spine,L,2048,2048,1.0,None,False,0.5295,0.2657,0.0,1.0,0.028,0.279,-0.04012,f0bd2e77dbb5,0,0,0,0,0,0,1
+435,PAT_IM-0435,435_IM-0435-4001.jpg,train,True,normal,L,2496,2048,0.8205,None,False,0.71136,0.19739,0.11373,1.0,0.0,0.192,-0.10466,97d11e305116,0,0,0,0,0,0,1
+436,PAT_IM-0436,436_IM-0436-4001.jpg,test,False,"calcinosis|cardiomegaly|hernia, hiatal",L,2048,2500,1.2207,None,False,0.4554,0.27159,0.0,1.0,0.103,0.368,0.0455,83261f24e197,0,0,0,0,0,0,1
+437,PAT_IM-0437,437_IM-0437-4001.jpg,train,False,aorta|aortic aneurysm|cardiomegaly|spine,L,2048,2496,1.2188,None,False,0.68041,0.21238,0.02745,1.0,0.0,0.077,0.08718,0cf9a91c8fe3,0,0,0,0,0,0,1
+438,PAT_IM-0438,438_IM-0438-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.61591,0.22175,0.0,1.0,0.0,0.217,0.06852,d3cf7deaabd7,0,0,0,0,0,0,1
+439,PAT_IM-0439,439_IM-0439-4001.jpg,train,False,calcinosis|granulomatous disease,L,2048,2051,1.0015,None,False,0.62565,0.20148,0.19216,1.0,0.0,0.05,0.01738,528b2755a381,0,1,0,0,0,0,1
+440,PAT_IM-0440,440_IM-0440-4001.jpg,train,False,atherosclerosis|cicatrix|emphysema|thickening,L,2494,2048,0.8212,None,False,0.56867,0.31886,0.0,1.0,0.0,0.036,-0.16547,7dd5be6c8e75,1,0,0,1,0,0,1
+441,PAT_IM-0441,441_IM-0441-4001.jpg,train,False,calcified granuloma|calcinosis|granulomatous disease|nodule,L,2048,2294,1.1201,None,False,0.64314,0.24162,0.0,1.0,0.001,0.086,-0.01355,5db6f71037f9,0,0,0,0,0,0,1
+442,PAT_IM-0442,442_IM-0442-4001.jpg,val,False,"lung|pulmonary disease, chronic obstructive",L,2048,2496,1.2188,None,False,0.58407,0.20176,0.0,1.0,0.001,0.339,-0.03751,67fa33786a92,0,0,0,0,0,0,1
+443,PAT_IM-0443,443_IM-0443-4001.jpg,train,False,thoracic vertebrae,L,2048,2061,1.0063,None,False,0.50594,0.24258,0.0,1.0,1.521,0.155,0.01298,8f727ad66ab8,0,0,0,0,0,0,1
+444,PAT_IM-0444,444_IM-0444-4001.jpg,train,True,normal,L,2496,2048,0.8205,None,False,0.64575,0.23602,0.06275,1.0,0.0,0.257,-0.08247,6e73c79681e9,0,0,0,0,0,0,1
+445,PAT_IM-0445,445_IM-0445-4001.jpg,train,True,normal,L,2496,2048,0.8205,None,False,0.68145,0.25152,0.0,1.0,0.004,0.201,0.03052,3798531f1e54,0,0,0,0,0,0,1
+446,PAT_IM-0446,446_IM-0446-4001.jpg,val,False,spondylosis,L,2048,2486,1.2139,None,False,0.73817,0.16291,0.16863,1.0,0.0,0.327,-0.00692,98c447d68e38,0,0,0,0,0,0,1
+448,PAT_IM-0448,448_IM-0448-4001.jpg,train,True,normal,L,2048,2446,1.1943,None,False,0.54281,0.23122,0.0,1.0,0.015,0.339,0.05463,fdc4eb4cf3c8,0,0,0,0,0,0,1
+449,PAT_IM-0449,449_IM-0449-4001.jpg,val,True,normal,L,2048,2496,1.2188,None,False,0.65076,0.18886,0.0,1.0,0.007,0.201,0.00866,e99c4bcdc32a,0,0,0,0,0,0,1
+450,PAT_IM-0450,450_IM-0450-4001.jpg,val,True,normal,L,2048,2496,1.2188,None,False,0.61419,0.20679,0.01176,1.0,0.0,0.256,0.0519,532697c12d53,0,0,0,0,0,0,1
+451,PAT_IM-0451,451_IM-0451-4001.jpg,val,False,calcinosis,L,2496,2048,0.8205,None,False,0.61154,0.24028,0.0,1.0,0.0,0.33,-0.00479,a12abd550c9f,1,1,0,0,0,0,1
+452,PAT_IM-0452,452_IM-0452-4001.jpg,val,False,sutures,L,2048,2496,1.2188,None,False,0.61969,0.23533,0.0,1.0,0.0,0.108,0.0207,664add72c74e,1,0,0,1,0,0,1
+453,PAT_IM-0453,453_IM-0453-4001.jpg,train,False,pulmonary fibrosis,L,2048,2051,1.0015,None,False,0.61515,0.22299,0.0,1.0,0.0,0.117,-0.01458,b513db0a7704,0,0,0,0,0,0,0
+454,PAT_IM-0454,454_IM-0454-4001.jpg,train,False,cardiomegaly,L,2048,2496,1.2188,None,False,0.71657,0.16189,0.25098,1.0,0.0,0.129,0.03162,712dc3770b78,0,0,0,0,1,0,1
+455,PAT_IM-0455,455_IM-0455-4001.jpg,train,False,cardiac shadow|lung|markings|pulmonary atelectasis|thoracic vertebrae,L,2048,2494,1.2178,None,False,0.69017,0.20129,0.0,1.0,0.0,0.226,-0.07702,47d18f36a1a2,0,1,0,0,0,0,1
+456,PAT_IM-0456,456_IM-0456-4001.jpg,train,False,granulomatous disease,L,2048,2048,1.0,None,False,0.67421,0.24269,0.0,1.0,0.0,0.059,-0.01313,da5e2e44934d,0,0,0,0,0,0,1
+457,PAT_IM-0457,457_IM-0457-4001.jpg,train,False,calcified granuloma|density|opacity,L,2048,2500,1.2207,None,False,0.56085,0.24273,0.0,1.0,0.094,0.383,-0.00975,e5935a4959a9,1,1,0,0,0,0,1
+458,PAT_IM-0458,458_IM-0458-4001.jpg,train,False,no indexing,L,2048,2048,1.0,None,False,0.68513,0.19442,0.22745,1.0,0.0,0.151,0.012,3def5aa01554,0,0,0,1,0,0,1
+459,PAT_IM-0459,459_IM-0459-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.73023,0.17042,0.11765,1.0,0.0,0.179,0.02073,e5d1e19ec68a,0,0,0,0,0,0,1
+460,PAT_IM-0460,460_IM-0460-4001.jpg,train,False,"aorta, thoracic",L,2048,2048,1.0,None,False,0.59387,0.25476,0.1451,1.0,0.0,0.044,-0.04514,e88c9ace02ae,0,0,0,0,0,0,1
+461,PAT_IM-0461,461_IM-0461-4001.jpg,train,True,normal,L,2048,2048,1.0,None,False,0.5316,0.30252,0.0,1.0,11.261,0.092,-0.02699,b3efdcab6279,0,0,0,0,0,0,1
+462,PAT_IM-0462,462_IM-0462-4001.jpg,train,False,"aorta, thoracic|cardiomegaly",L,2048,2496,1.2188,None,False,0.60712,0.19437,0.07059,1.0,0.0,0.262,-0.007,f0904c82f159,0,0,0,0,0,0,1
+463,PAT_IM-0463,463_IM-0463-4001.jpg,train,False,calcinosis|mass|opacity|osteophyte,L,2048,2048,1.0,None,False,0.68095,0.24279,0.01569,1.0,0.0,0.031,-0.00392,44d2ae96668a,1,0,0,0,0,0,1
+464,PAT_IM-0464,464_IM-0464-4001.jpg,train,False,diaphragmatic eventration|spine,L,2048,2496,1.2188,None,False,0.64602,0.23115,0.0,1.0,0.0,0.123,-0.07332,9332709baf43,0,1,0,0,0,0,1
+465,PAT_IM-0465,465_IM-0465-4001.jpg,val,False,opacity|pleural effusion|pneumothorax|pulmonary atelectasis,L,2474,2048,0.8278,None,False,0.65867,0.23963,0.0,1.0,0.012,0.101,-0.01047,6dd1b5c744b7,0,1,0,1,0,0,1
+466,PAT_IM-0466,466_IM-0466-4001.jpg,train,False,aorta|scoliosis,L,2494,2048,0.8212,None,False,0.66983,0.22442,0.0,1.0,0.0,0.283,0.0207,2e1d701e7908,0,0,0,0,0,0,1
+468,PAT_IM-0468,468_IM-0468-4001.jpg,train,False,"costophrenic angle|density|fractures, bone|lung|nodule",L,2048,2048,1.0,None,False,0.59922,0.23018,0.14118,1.0,0.0,0.204,0.0178,64c1002334c0,1,1,0,1,1,0,1
+469,PAT_IM-0469,469_IM-0469-4001.jpg,train,False,scoliosis|spine,L,2048,2496,1.2188,None,False,0.64899,0.17946,0.08627,1.0,0.0,0.109,-0.01192,67767a331667,0,0,0,0,0,0,1
+470,PAT_IM-0470,470_IM-0470-4001.jpg,train,True,normal,L,2496,2048,0.8205,None,False,0.67481,0.20487,0.0,1.0,0.0,0.211,-0.05209,d0be543e4938,0,0,0,0,0,0,1
+471,PAT_IM-0471,471_IM-0471-4001.jpg,val,False,funnel chest,L,2496,2048,0.8205,None,False,0.62075,0.25048,0.0,1.0,0.0,0.124,-0.00418,04b767f5b479,0,0,0,0,0,0,1
+472,PAT_IM-0472,472_IM-0472-4001.jpg,train,False,thoracic vertebrae,L,2048,2496,1.2188,None,False,0.62951,0.20055,0.0,1.0,0.001,0.174,-0.0794,131fadbb389d,0,0,0,0,0,0,1
+473,PAT_IM-0473,473_IM-0473-4001.jpg,test,True,normal,L,2048,2054,1.0029,None,False,0.54834,0.23779,0.0,1.0,0.002,0.137,-0.01782,2773f769a70b,0,0,0,0,0,0,1
+474,PAT_IM-0474,474_IM-0474-4001.jpg,val,True,normal,L,2365,2048,0.866,None,False,0.45686,0.28155,0.0,1.0,10.104,0.226,-0.05372,98c05c396804,0,0,0,0,0,0,1
+475,PAT_IM-0475,475_IM-0475-4001.jpg,train,True,normal,L,2048,2051,1.0015,None,False,0.59075,0.21981,0.09412,1.0,0.0,0.247,0.00733,050a341684da,0,0,0,0,0,0,1
+476,PAT_IM-0476,476_IM-0476-4001.jpg,train,False,calcinosis,L,2048,2048,1.0,None,False,0.58849,0.26672,0.01176,1.0,0.0,0.076,-0.03079,37c9e5d278e5,0,0,0,0,0,0,1
+477,PAT_IM-0477,477_IM-0477-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.69088,0.17692,0.10196,1.0,0.0,0.131,-0.01141,83bd8bb11cc3,0,0,0,0,0,0,1
+478,PAT_IM-0478,478_IM-0478-4001.jpg,train,False,spondylosis,L,2048,2500,1.2207,None,False,0.59032,0.2483,0.0,1.0,0.001,0.261,0.1072,d4b407619bf6,0,0,0,0,0,0,1
+479,PAT_IM-0479,479_IM-0479-4001.jpg,train,True,normal,L,2496,2048,0.8205,None,False,0.65484,0.19709,0.04314,1.0,0.0,0.286,0.04456,d1482b73a7b3,0,0,0,0,0,0,1
+480,PAT_IM-0480,480_IM-0480-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.66449,0.19866,0.0,1.0,0.001,0.157,-0.0325,554d5fa45c1a,0,0,0,0,0,0,1
+481,PAT_IM-0481,481_IM-0481-4001.jpg,test,False,"atherosclerosis|bone diseases, metabolic|calcinosis|catheters, indwelling|cervical vertebrae|lung|pulmonary disease, chronic obstructive",L,2499,2048,0.8195,None,False,0.65221,0.23347,0.0,1.0,0.0,0.048,-0.00602,900b0326abdc,1,0,0,0,0,0,0
+482,PAT_IM-0482,482_IM-0482-4001.jpg,train,False,"tube, inserted",L,2496,2048,0.8205,None,False,0.71686,0.18316,0.22745,1.0,0.0,0.363,-0.09732,98e2f564ab32,0,0,0,0,0,0,0
+483,PAT_IM-0483,483_IM-0483-4001.jpg,train,False,atherosclerosis|cardiomegaly|diaphragm|lung|markings,L,2048,2048,1.0,None,False,0.5601,0.30078,0.0,1.0,0.005,0.111,0.04291,0dcba2bd6f26,0,0,0,0,0,0,1
+484,PAT_IM-0484,484_IM-0484-4001.jpg,train,False,atherosclerosis|lung|scoliosis,L,2048,2048,1.0,None,False,0.63188,0.28698,0.0,1.0,0.003,0.122,-0.03359,67bc0d527b0a,0,0,0,0,0,0,1
+485,PAT_IM-0485,485_IM-0485-4001.jpg,train,False,no indexing,L,2048,2496,1.2188,None,False,0.5932,0.23344,0.0,1.0,0.0,0.166,-0.05956,0c84b86033fd,0,0,0,0,0,0,1
+486,PAT_IM-0486,486_IM-0486-4001.jpg,test,False,"aorta, thoracic|cicatrix|costophrenic angle|thickening",L,2048,2048,1.0,None,False,0.6258,0.23748,0.0,1.0,0.0,0.062,-0.02858,fdc92500516d,0,1,0,0,1,0,1
+487,PAT_IM-0487,487_IM-0487-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.68393,0.20945,0.0,1.0,0.0,0.1,0.02004,20129296d803,0,0,0,0,0,0,1
+488,PAT_IM-0488,488_IM-0488-4001.jpg,val,False,surgical instruments,L,2480,2016,0.8129,None,False,0.71647,0.23661,0.0,1.0,0.0,0.374,0.03466,bb8f4659db3e,1,0,0,0,0,0,1
+489,PAT_IM-0489,489_IM-0489-4001.jpg,train,False,granuloma,L,2048,2048,1.0,None,False,0.55892,0.25193,0.12157,1.0,0.0,0.182,-0.00859,fb9bb6ce7fd5,0,0,0,0,0,0,1
+490,PAT_IM-0490,490_IM-0490-4001.jpg,train,False,technical quality of image unsatisfactory,L,2053,2048,0.9976,None,False,0.46703,0.26298,0.0549,1.0,0.0,0.388,0.15224,d96db6fb9aaf,0,0,0,0,0,0,1
+491,PAT_IM-0491,491_IM-0491-4001.jpg,train,False,opacity|pulmonary atelectasis,L,2048,2496,1.2188,None,False,0.59536,0.17956,0.19216,1.0,0.0,0.155,0.01725,b81539e1e1e7,0,0,0,0,0,0,1
+492,PAT_IM-0492,492_IM-0492-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.62096,0.28201,0.0,1.0,0.0,0.124,-0.05401,3a98e2229910,0,0,0,0,0,0,1
+493,PAT_IM-0493,493_IM-0493-4001.jpg,train,False,calcinosis,L,2048,2496,1.2188,None,False,0.6461,0.22566,0.0,1.0,0.003,0.145,-0.00543,2c7b4e418b2f,0,0,1,0,0,0,1
+494,PAT_IM-0494,494_IM-0494-4001.jpg,val,False,opacity,L,2048,2048,1.0,None,False,0.61837,0.27132,0.0,1.0,0.001,0.079,0.05496,beab7ed02cfb,1,1,0,0,0,0,1
+495,PAT_IM-0495,495_IM-0495-4001.jpg,train,False,airspace disease,L,2048,2496,1.2188,None,False,0.60652,0.25826,0.01176,1.0,0.0,0.16,0.01467,93f5117b8191,0,0,0,0,0,0,1
+496,PAT_IM-0496,496_IM-0496-4001.jpg,train,True,normal,L,2048,2055,1.0034,None,False,0.55488,0.22823,0.0,1.0,0.001,0.069,-0.01555,170228a96c08,1,0,0,0,0,0,1
+497,PAT_IM-0497,497_IM-0497-4001.jpg,test,True,normal,L,2048,2462,1.2021,None,False,0.49238,0.25159,0.0,1.0,6.401,0.283,0.04976,97f5bd27ba5d,0,0,0,0,0,0,1
+498,PAT_IM-0498,498_IM-0498-4001.jpg,train,False,mass|thoracic vertebrae,L,2048,2496,1.2188,None,False,0.67795,0.22007,0.03137,1.0,0.0,0.12,0.07361,4d9c9b9d4989,0,1,0,0,0,0,1
+499,PAT_IM-0499,499_IM-0499-4001.jpg,val,True,normal,L,2496,2048,0.8205,None,False,0.71307,0.22784,0.0,1.0,0.0,0.293,-0.05956,00884e819822,0,0,0,0,0,0,1
+501,PAT_IM-0501,501_IM-0501-4001.jpg,train,False,opacity,L,2048,2496,1.2188,None,False,0.57165,0.18947,0.12549,1.0,0.0,0.184,-0.01167,824d8379d67c,0,0,0,0,0,0,1
+502,PAT_IM-0502,502_IM-0502-4001.jpg,train,True,normal,L,2048,2077,1.0142,None,False,0.51818,0.24705,0.0,1.0,5.066,0.134,-0.02634,3164acd14258,0,0,0,0,0,0,1
+503,PAT_IM-0503,503_IM-0503-4001.jpg,train,True,normal,L,2048,2051,1.0015,None,False,0.72957,0.20402,0.17647,1.0,0.0,0.014,0.03122,99cc91c6260a,0,0,0,0,0,0,1
+504,PAT_IM-0504,504_IM-0504-4001.jpg,val,False,calcified granuloma|cicatrix|opacity|pulmonary atelectasis|spine,L,2496,2048,0.8205,None,False,0.68788,0.2072,0.00392,1.0,0.0,0.13,-0.11639,c876ffd72578,1,0,0,0,0,0,1
+505,PAT_IM-0505,505_IM-0505-4001.jpg,train,True,normal,L,2496,2048,0.8205,None,False,0.66544,0.20084,0.14118,1.0,0.0,0.21,-0.06552,0cc5978d9306,0,0,0,0,0,0,1
+506,PAT_IM-0506,506_IM-0506-4001.jpg,train,True,normal,L,2048,2494,1.2178,None,False,0.65556,0.21645,0.11765,1.0,0.0,0.239,0.0055,a51c457c62ed,0,0,0,0,0,0,1
+507,PAT_IM-0507,507_IM-0507-4001.jpg,test,False,no indexing,L,2048,2048,1.0,None,False,0.66409,0.25726,0.0,1.0,0.002,0.065,-0.00386,b74cc178c7c7,0,0,0,0,0,0,1
+508,PAT_IM-0508,508_IM-0508-4001.jpg,train,True,normal,L,2048,2058,1.0049,None,False,0.53944,0.25531,0.0,1.0,0.194,0.268,-0.03474,907441c3007d,0,0,0,0,0,0,1
+509,PAT_IM-0509,509_IM-0509-4001.jpg,test,False,"airspace disease|catheters, indwelling|pleural effusion|tube, inserted",L,2048,2494,1.2178,None,False,0.59063,0.27703,0.0,1.0,0.0,0.231,-0.17478,b4a8ebb59df7,1,1,0,0,0,0,0
+510,PAT_IM-0510,510_IM-0510-4001.jpg,test,True,normal,L,2048,2048,1.0,None,False,0.65754,0.2359,0.12941,1.0,0.0,0.022,0.08539,14befc3d4333,0,0,0,0,0,0,1
+511,PAT_IM-0511,511_IM-0511-4001.jpg,train,False,diaphragm|lung,L,2496,2048,0.8205,None,False,0.55346,0.26108,0.0,1.0,0.008,0.317,0.11937,0ba377e57b2a,0,0,0,0,0,0,1
+512,PAT_IM-0512,512_IM-0512-4001.jpg,train,False,thoracic vertebrae,L,2048,2496,1.2188,None,False,0.67604,0.21191,0.00392,1.0,0.0,0.055,-0.04385,a55bd73af89d,0,0,0,0,0,0,1
+513,PAT_IM-0513,513_IM-0513-4001.jpg,val,False,cardiac shadow|cardiomegaly|heart atria|lung|thickening|thoracic vertebrae,L,2048,2051,1.0015,None,False,0.60474,0.20398,0.20392,1.0,0.0,0.029,-0.02352,4715a263395d,1,1,0,1,0,0,1
+514,PAT_IM-0514,514_IM-0514-4001.jpg,train,True,normal,L,2048,2496,1.2188,None,False,0.69286,0.20494,0.0,1.0,0.001,0.2,0.00255,bfd015777171,0,0,0,0,1,0,1

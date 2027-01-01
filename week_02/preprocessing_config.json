@@ -1,0 +1,62 @@
+{
+  "project": "AI-Based Medical Image Analysis and Clinical Report Generation System",
+  "week": "Week 02",
+  "selected_modality": "CXR - Frontal",
+  "seed": 42,
+  "train_ratio": 0.7,
+  "val_ratio": 0.15,
+  "test_ratio": 0.15,
+  "baseline_resolution": 224,
+  "high_resolution": 512,
+  "recommended_resolution": 512,
+  "resize_mode": "letterbox",
+  "interpolation": "bicubic",
+  "pad_value": 0.0,
+  "apply_exif_transpose": true,
+  "allow_horizontal_flip": false,
+  "allow_vertical_flip": false,
+  "forbidden_transforms": [
+    "horizontal_flip (corrupts left/right laterality in paired clinical reports; mimics dextrocardia)",
+    "vertical_flip (anatomically invalid inversion of lung apices and diaphragm)",
+    "large_rotation_gt_5deg (distorts cardiomediastinal contour and costophrenic angles)",
+    "aggressive_random_crop (can remove lung apices, pleural margins, or costophrenic sulci)",
+    "heavy_gaussian_blur (erases fine interstitial markings, micronodules, and pneumothorax lines)",
+    "aggressive_clahe_gt_2.0 (amplifies detector noise and mimics fake interstitial opacities)",
+    "color_jitter_hue_saturation (not meaningful for single-channel chest radiographs)"
+  ],
+  "percentile_low": 1.0,
+  "percentile_high": 99.0,
+  "clahe_clip_limit": 1.5,
+  "clahe_tile_grid_size": [
+    8,
+    8
+  ],
+  "rejected_clahe_clip_limit": 5.0,
+  "aug_max_rotation_deg": 3.0,
+  "aug_max_translation_frac": 0.02,
+  "aug_scale_range": [
+    0.97,
+    1.03
+  ],
+  "aug_brightness_delta": 0.08,
+  "aug_contrast_delta": 0.08,
+  "aug_gamma_range": [
+    0.9,
+    1.1
+  ],
+  "output_channels": 3,
+  "normalization_mode": "train_zscore",
+  "intensity_transform": "percentile_window",
+  "train_mean": 0.59866,
+  "train_std": 0.270283,
+  "imagenet_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "imagenet_std": [
+    0.229,
+    0.224,
+    0.225
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "checks": [
+    {
+      "check": "paired_counts_and_jsonl_sync",
+      "passed": true,
+      "detail": "all=483, train=339, val=72, test=72, jsonl=483"
+    },
+    {
+      "check": "excluded_study_16_absent",
+      "passed": true,
+      "detail": "study_id=16 absent from all paired exports"
+    },
+    {
+      "check": "zero_leakage_across_splits",
+      "passed": true,
+      "detail": "patient_overlap=0, study_overlap=0, image_overlap=0"
+    },
+    {
+      "check": "week02_split_sync",
+      "passed": true,
+      "detail": "exact_match_483=True"
+    },
+    {
+      "check": "negation_100pct_retained",
+      "passed": true,
+      "detail": "retained=483/483 studies"
+    },
+    {
+      "check": "uncertainty_100pct_retained",
+      "passed": true,
+      "detail": "retained=483/483 studies"
+    },
+    {
+      "check": "redaction_and_period_artifacts_cleaned",
+      "passed": true,
+      "detail": "leftover_XXXX=0, leftover_angle_redactions=0, leftover_dup_or_spaced_periods=0"
+    },
+    {
+      "check": "section_separation_and_targets",
+      "passed": true,
+      "detail": "empty_targets=0, impression_only_keeps_findings_empty=True"
+    },
+    {
+      "check": "aligned_images_exist_on_disk",
+      "passed": true,
+      "detail": "resolved=483/483, missing=0"
+    },
+    {
+      "check": "valid_assertion_taxonomy",
+      "passed": true,
+      "detail": "rows=483, concepts=22, invalid_values=[]"
+    },
+    {
+      "check": "cleaning_examples_exported",
+      "passed": true,
+      "detail": "n_examples=20, md_exists=True"
+    },
+    {
+      "check": "unit_clinical_polarity_regression",
+      "passed": true,
+      "detail": "assertions={'cardiomegaly': 'AFFIRMED', 'fibrosis_or_scarring': 'UNCERTAIN', 'nodule_or_mass': 'UNCERTAIN', 'pleural_effusion': 'NEGATED', 'pulmonary_edema': 'NEGATED'}"
+    }
+  ],
+  "all_passed": true
+}
